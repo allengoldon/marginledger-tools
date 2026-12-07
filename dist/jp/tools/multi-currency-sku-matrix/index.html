@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>多通貨 越境SKU利益マトリクス＆Excel対応CSV出力ツール | MarginLedger Tools</title>
+  <meta name="description" content="米国(USD)・ドイツ(EUR)・スペイン(EUR)・日本(JPY)など複数市場のSKUを一括比較。輸入原価・純利益率・損益分岐ROAS・為替手数料削減額を一覧化しUTF-8 BOM付CSVで出力。">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/jp/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/multi-currency-sku-matrix/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "多通貨 越境SKU利益マトリクス＆Excel対応CSV出力ツール", "url": "https://allengoldon.github.io/marginledger-tools/jp/tools/multi-currency-sku-matrix/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "SKUリストや仕入原価が外部に送信されることはありませんか？", "acceptedAnswer": {"@type": "Answer", "text": "一切ありません。一括計算とCSVファイルの生成はすべてブラウザ内のローカルメモリだけで完結します。"}}, {"@type": "Question", "name": "異なる通貨のSKUを混在させて比較できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。行ごとに仕向国・通貨・関税率・VAT率・税込設定を個別に設定でき、全SKUの加重平均利益率も確認できます。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">計算機一覧</a>
+        <a href="../../../about/">計算ロジック</a>
+        <a href="../../../privacy/">プライバシー</a>
+        <a href="../../../contact/">関連ツール・開示</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/multi-currency-sku-matrix/" hreflang="en">EN</a><a class="lang-pill active" href="./" hreflang="ja">JP</a><a class="lang-pill" href="../../../de/tools/multi-currency-sku-matrix/" hreflang="de">DE</a><a class="lang-pill" href="../../../es/tools/multi-currency-sku-matrix/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Batch &amp; CSV • JP</span>
+      <h1>多通貨 越境SKU利益マトリクス＆Excel対応CSV出力ツール</h1>
+      <p>複数SKU・複数通貨（USD / EUR / JPY / GBP）の採算性を1つのテーブルで横並び比較。ブラウザ上で編集・再計算し、文字化けしないUTF-8 BOM付きCSVとしてワンクリック保存できます。</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="panel" data-suite="matrix">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-matrix-jp">Responsive Display Ad Placement (tool-matrix-jp) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="越境ECポートフォリオ健全性ベンチマーク">
+      <h2 class="section-title">越境ECポートフォリオ健全性ベンチマーク</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>広告後 純利益率の目安</td><td>18% – 30%</td><td>関税・FBA費・返品・広告費控除後</td><td>12%未満は運賃高騰や広告CPC上昇で容易に赤字転落する危険水準です。</td></tr>
+            <tr><td>投下原価ROIの目安</td><td>80% – 120%以上</td><td>純利益 ÷ 輸入総原価</td><td>海上輸送＋在庫回転（45〜75日）の運転資金効率を守る基準です。</td></tr>
+            <tr><td>外貨送金スプレッド差</td><td>0.45% vs 3.5%</td><td>Wise等の低コスト送金 vs 銀行電信送金</td><td>仕入代金3%の為替コスト削減は、そのまま純利益の上乗せになります。</td></tr>
+            <tr><td>CSV出力仕様</td><td>UTF-8 BOM付</td><td>RFC-4180準拠・数式インジェクション対策</td><td>日本語Excelでも文字化けせず安全に開けます。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>SKUリストや仕入原価が外部に送信されることはありませんか？</h3>
+          <p>一切ありません。一括計算とCSVファイルの生成はすべてブラウザ内のローカルメモリだけで完結します。</p>
+        </div>
+        <div class="faq-item">
+          <h3>異なる通貨のSKUを混在させて比較できますか？</h3>
+          <p>はい。行ごとに仕向国・通貨・関税率・VAT率・税込設定を個別に設定でき、全SKUの加重平均利益率も確認できます。</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="越境EC向け 実務自動化・インボイス・データ連携ツール">
+      <h2 class="section-title">越境EC向け 実務自動化・インボイス・データ連携ツール</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · E-Commerce Ops Guardrails · 8 Production Automation Blueprints</div>
+            <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
+            <p>Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · SEC EDGAR API · Pay-Per-Event · B2B Lead Intel</div>
+            <h3>US Startup Funding (Form D) &amp; 8-K Radar MCP</h3>
+            <p>Track newly filed US startup fundings (SEC Form D) and 8-K corporate triggers via official SEC EDGAR APIs for B2B wholesale prospecting and market signals.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/us-startup-funding-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — ブラウザ内メモリ完結・サーバー送信ゼロ • 正式なHSコードと通関税率は通関業者にご確認ください。</div>
+      <div>
+        <a href="../../../about/">計算ロジック</a> ·
+        <a href="../../../privacy/">プライバシー</a> ·
+        <a href="../../../contact/">関連ツール・開示</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "jp";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon FBA / Shopify / Etsy 純利益率・損益分岐ROAS・目標価格逆算計算機 | MarginLedger Tools</title>
+  <meta name="description" content="税込販売価格からの消費税・VAT自動分離、Amazon販売手数料（税込基準）、FBA配送代行手数料、返品率、広告CPAを加味した純利益・ROI・損益分岐ROASと目標利益率からの逆算販売価格を算出。">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/jp/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Amazon FBA / Shopify / Etsy 純利益率・損益分岐ROAS・目標価格逆算計算機", "url": "https://allengoldon.github.io/marginledger-tools/jp/tools/marketplace-margin-roas/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "損益分岐ROAS（Break-Even ROAS）とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "「販売価格 ÷ 広告費控除前利益」で計算される、広告が赤字にならない最低限の広告費用対効果です。たとえば販売価格4,000円で広告前利益が1,000円なら、損益分岐ROASは4.0倍（400%）です。"}}, {"@type": "Question", "name": "目標利益率を満たす販売価格はどうやって逆算していますか？", "acceptedAnswer": {"@type": "Answer", "text": "消費税の割り戻しと、税込価格に比例する販売手数料率を連立方程式で厳密に解くことで、誤差のない推奨売価を1回で算出しています。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">計算機一覧</a>
+        <a href="../../../about/">計算ロジック</a>
+        <a href="../../../privacy/">プライバシー</a>
+        <a href="../../../contact/">関連ツール・開示</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/marketplace-margin-roas/" hreflang="en">EN</a><a class="lang-pill active" href="./" hreflang="ja">JP</a><a class="lang-pill" href="../../../de/tools/marketplace-margin-roas/" hreflang="de">DE</a><a class="lang-pill" href="../../../es/tools/marketplace-margin-roas/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">FBA &amp; ROAS • JP</span>
+      <h1>Amazon FBA / Shopify / Etsy 純利益率・損益分岐ROAS・目標価格逆算計算機</h1>
+      <p>「売価から粗利を引いただけの甘い計算」を卒業。税込売価から消費税・VATを正しく割り戻した上で、グロスの売価にかかるプラットフォーム手数料・FBA発送費・広告費を差し引き、純利益・損益分岐ROAS・目標利益率達成価格を即時に逆算します。</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="margin">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-margin-jp">Responsive Display Ad Placement (tool-margin-jp) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="主要ECチャネルの手数料構造と税込計算のポイント">
+      <h2 class="section-title">主要ECチャネルの手数料構造と税込計算のポイント</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>Amazon FBA (JP / US / EU)</td><td>販売手数料 8%–15%（税込価格基準）</td><td>FBA配送代行費＋保管料</td><td>販売手数料は税抜売上ではなく顧客支払総額（税込）に対して課金される点に注意。</td></tr>
+            <tr><td>Shopify 自社EC</td><td>決済手数料 3.25%–3.6%前後</td><td>3PL出荷費＋広告獲得単価 (CPA)</td><td>モール手数料が低い分、広告ROASとLTVの管理が利益の鍵になります。</td></tr>
+            <tr><td>Etsy 越境ハンドメイド</td><td>取引手数料 6.5% + 決済手数料</td><td>出品料 + オフサイト広告費(12–15%)</td><td>海外バイヤー向け販売では為替とオフサイト広告適用有無で利益が大きく変わります。</td></tr>
+            <tr><td>税込価格の正しい割り戻し</td><td>税抜売上 = 税込売価 ÷ (1 + 税率)</td><td>例: ¥3,300 ÷ 1.10 = ¥3,000</td><td>税込価格に10%を掛けるのではなく、1.10で割るのが正確な会計処理です。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>損益分岐ROAS（Break-Even ROAS）とは何ですか？</h3>
+          <p>「販売価格 ÷ 広告費控除前利益」で計算される、広告が赤字にならない最低限の広告費用対効果です。たとえば販売価格4,000円で広告前利益が1,000円なら、損益分岐ROASは4.0倍（400%）です。</p>
+        </div>
+        <div class="faq-item">
+          <h3>目標利益率を満たす販売価格はどうやって逆算していますか？</h3>
+          <p>消費税の割り戻しと、税込価格に比例する販売手数料率を連立方程式で厳密に解くことで、誤差のない推奨売価を1回で算出しています。</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="越境EC向け 実務自動化・インボイス・データ連携ツール">
+      <h2 class="section-title">越境EC向け 実務自動化・インボイス・データ連携ツール</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · E-Commerce Ops Guardrails · 8 Production Automation Blueprints</div>
+            <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
+            <p>Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · SEC EDGAR API · Pay-Per-Event · B2B Lead Intel</div>
+            <h3>US Startup Funding (Form D) &amp; 8-K Radar MCP</h3>
+            <p>Track newly filed US startup fundings (SEC Form D) and 8-K corporate triggers via official SEC EDGAR APIs for B2B wholesale prospecting and market signals.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/us-startup-funding-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Zero-Upload Web Suite · インボイス / §19 UStG · 100% Free · Browser-Only</div>
+            <h3>JP &amp; DE Freelance Tax &amp; Invoice Tools</h3>
+            <p>Zero-upload Japanese Qualified Invoice (Tekikaku) and German Kleinunternehmer / VAT invoice compliance calculators for EU and Japan operators.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://allengoldon.github.io/jp-de-freelance-tools/" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — ブラウザ内メモリ完結・サーバー送信ゼロ • 正式なHSコードと通関税率は通関業者にご確認ください。</div>
+      <div>
+        <a href="../../../about/">計算ロジック</a> ·
+        <a href="../../../privacy/">プライバシー</a> ·
+        <a href="../../../contact/">関連ツール・開示</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "jp";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

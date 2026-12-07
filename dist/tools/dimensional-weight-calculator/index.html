@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volumetric / Dimensional Weight, CBM &amp; Carton Packaging Optimizer | MarginLedger Tools</title>
+  <meta name="description" content="Calculate DHL/FedEx/UPS/Amazon FBA dimensional weight (cm/5000, in/139), CBM container capacity, and freight savings from trimming 1 cm off carton dimensions.">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Volumetric / Dimensional Weight, CBM & Carton Packaging Optimizer", "url": "https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did my air shipping invoice double when shipping lightweight pillows or boxes?", "acceptedAnswer": {"@type": "Answer", "text": "Couriers bill on whichever is higher: Actual Gross Weight or Volumetric Weight (L × W × H ÷ 5000). A bulky lightweight carton triggers a high dimensional weight penalty."}}, {"@type": "Question", "name": "How much can trimming 1 cm per box side actually save?", "acceptedAnswer": {"@type": "Answer", "text": "Because volume scales cubically, trimming 1 cm off a 40×30×30 cm carton cuts volume by nearly 9%, frequently dropping billable weight below the next pricing tier."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">All Calculators</a>
+        <a href="../../about/">Methodology</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../contact/">Tools &amp; Disclosure</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill active" href="./" hreflang="en">EN</a><a class="lang-pill" href="../../jp/tools/dimensional-weight-calculator/" hreflang="ja">JP</a><a class="lang-pill" href="../../de/tools/dimensional-weight-calculator/" hreflang="de">DE</a><a class="lang-pill" href="../../es/tools/dimensional-weight-calculator/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Freight &amp; CBM • EN</span>
+      <h1>Volumetric / Dimensional Weight, CBM &amp; Carton Packaging Optimizer</h1>
+      <p>Prevent surprise air-express dimensional weight surcharges. Compare actual vs volumetric billable weight, calculate total CBM and 20ft/40ft container fit, and simulate shrinking carton dimensions by 1 cm.</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="dimweight">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-dimweight-en">Responsive Display Ad Placement (tool-dimweight-en) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="Standard Carrier Dimensional Weight Divisors">
+      <h2 class="section-title">Standard Carrier Dimensional Weight Divisors</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>DHL / FedEx / UPS Air Express</td><td>5,000 (cm³ / kg)</td><td>139 (in³ / lb)</td><td>Standard global air courier billing divisor; always rounded up per carrier rules.</td></tr>
+            <tr><td>IATA Air Cargo (Consolidators)</td><td>6,000 (cm³ / kg)</td><td>166 (in³ / lb)</td><td>Common airport-to-airport freight forwarder volumetric ratio (1 CBM = 166.67 kg).</td></tr>
+            <tr><td>Amazon FBA US Inbound/Outbound</td><td>N/A (use inches)</td><td>139 (in³ / lb)</td><td>Applied to Large Standard and Oversize tiers when dim weight exceeds unit weight.</td></tr>
+            <tr><td>Ocean LCL Freight</td><td>1 CBM = 1,000 kg</td><td>35.315 ft³ = 1 CBM</td><td>LCL bills per W/M (Weight or Measure, whichever is greater, 1 CBM min).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Why did my air shipping invoice double when shipping lightweight pillows or boxes?</h3>
+          <p>Couriers bill on whichever is higher: Actual Gross Weight or Volumetric Weight (L × W × H ÷ 5000). A bulky lightweight carton triggers a high dimensional weight penalty.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How much can trimming 1 cm per box side actually save?</h3>
+          <p>Because volume scales cubically, trimming 1 cm off a 40×30×30 cm carton cuts volume by nearly 9%, frequently dropping billable weight below the next pricing tier.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="Recommended Seller Automation, Invoice &amp; Data Tools">
+      <h2 class="section-title">Recommended Seller Automation, Invoice &amp; Data Tools</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · E-Commerce Ops Guardrails · 8 Production Automation Blueprints</div>
+            <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
+            <p>Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · UK FTS &amp; World Bank · Pay-Per-Event · JSON / CSV &amp; MCP</div>
+            <h3>Global Gov Tender &amp; Procurement Radar MCP</h3>
+            <p>Monitor live global public procurement tenders and supply contracts from UK Find a Tender (OCDS) and World Bank Notices with clean structured exports.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/global-tender-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — Offline-ready static calculator suite • Zero server uploads • Verify final customs classifications with a licensed customs broker.</div>
+      <div>
+        <a href="../../about/">Methodology</a> ·
+        <a href="../../privacy/">Privacy</a> ·
+        <a href="../../contact/">Tools &amp; Disclosure</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "en";</script>
+  <script src="../../assets/landed-cost-core.js" defer></script>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>

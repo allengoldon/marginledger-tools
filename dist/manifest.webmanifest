@@ -1,0 +1,9 @@
+{
+  "name": "MarginLedger Tools",
+  "short_name": "MarginLedger",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#0b1628",
+  "description": "Cross-Border E-Commerce Landed Cost, VAT/Tariff & Marketplace Margin Calculators"
+}

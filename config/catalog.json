@@ -1,0 +1,541 @@
+{
+  "site": {
+    "brand": "MarginLedger Tools",
+    "tagline": "Cross-Border E-Commerce Landed Cost, VAT/Tariff & Marketplace Margin Calculators",
+    "base_url": "https://allengoldon.github.io/marginledger-tools",
+    "adsense_publisher_id": "",
+    "affiliate_disclosure": "Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.",
+    "privacy_pledge": "100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server."
+  },
+  "languages": [
+    {
+      "code": "en",
+      "hreflang": "en",
+      "path_prefix": "",
+      "label": "English",
+      "short_label": "EN",
+      "home_title": "MarginLedger Tools — Cross-Border Landed Cost, VAT/Tariff & FBA Margin Suite",
+      "home_description": "Free zero-upload cross-border e-commerce calculators for US, EU, Germany, Spain, UK, and Japan sellers: landed cost, import VAT & duty, dimensional weight, Amazon FBA / Shopify net margin, and break-even ROAS.",
+      "hero_kicker": "100% Client-Side • EN / JP / DE / ES Localized",
+      "hero_title": "Know Your True Landed Cost, Import VAT & Break-Even ROAS Before You Wire Supplier Funds",
+      "hero_subtitle": "Built for Shopify, Amazon FBA, and Etsy cross-border sellers shipping into the US, Germany, Spain, Japan, UK, and Australia. Instant math, zero spreadsheets broken by VAT-inclusive pricing, zero server uploads.",
+      "open_tool_cta": "Open Calculator",
+      "partners_heading": "Recommended Seller Automation, Invoice & Data Tools",
+      "suites_heading": "4 Core Cross-Border Seller Calculators",
+      "nav_home": "All Calculators",
+      "nav_privacy": "Privacy",
+      "nav_about": "Methodology",
+      "nav_contact": "Tools & Disclosure",
+      "footer_note": "Offline-ready static calculator suite • Zero server uploads • Verify final customs classifications with a licensed customs broker."
+    },
+    {
+      "code": "jp",
+      "hreflang": "ja",
+      "path_prefix": "jp",
+      "label": "日本語",
+      "short_label": "JP",
+      "home_title": "MarginLedger Tools — 越境EC 関税・輸入消費税・容積重量・FBA利益率計算スイート",
+      "home_description": "日本・米国・EU（ドイツ/スペイン）・英国向けの越境ECセラー専用無料計算ツール。CIF課税価格・輸入消費税（10%）・容積重量・Amazon FBA/Shopify純利益率・損益分岐ROASをブラウザ完結で即座に算出。",
+      "hero_kicker": "ブラウザ完結・アップロード不要 • EN / JP / DE / ES 対応",
+      "hero_title": "発注前に「輸入関税・輸入消費税・容積重量・損益分岐ROAS」を1円単位で可視化",
+      "hero_subtitle": "Amazon FBA・Shopify・Etsyの越境EC事業者向けに設計。外貨送金スプレッド（銀行3.5% vs Wise）や税込価格からの逆算ネット利益率まで即時にシミュレーションできます。",
+      "open_tool_cta": "計算ツールを開く",
+      "partners_heading": "越境EC向け 実務自動化・インボイス・データ連携ツール",
+      "suites_heading": "4つの越境EC専用インタラクティブ計算機",
+      "nav_home": "計算機一覧",
+      "nav_privacy": "プライバシー",
+      "nav_about": "計算ロジック",
+      "nav_contact": "関連ツール・開示",
+      "footer_note": "ブラウザ内メモリ完結・サーバー送信ゼロ • 正式なHSコードと通関税率は通関業者にご確認ください。"
+    },
+    {
+      "code": "de",
+      "hreflang": "de",
+      "path_prefix": "de",
+      "label": "Deutsch",
+      "short_label": "DE",
+      "home_title": "MarginLedger Tools — Zoll-, Einfuhrumsatzsteuer- & FBA-Margenrechner",
+      "home_description": "Kostenlose Rechner für Amazon FBA, Shopify und Etsy Händler in Deutschland & EU: Landed Cost, Zollwert (CIF), 19% Einfuhrumsatzsteuer (EUSt), Volumengewicht und Break-Even-ROAS.",
+      "hero_kicker": "100% Lokal im Browser • EN / JP / DE / ES",
+      "hero_title": "Echte Landed Costs, 19% EUSt, Volumengewicht & Break-Even-ROAS vor der Bestellung berechnen",
+      "hero_subtitle": "Entwickelt für Cross-Border-Händler mit Fokus auf Deutschland, EU-IOSS (€150-Grenze), USA, UK und Japan. Korrekte Netto-Umsatz-Extraktion aus Bruttopreisen und direkter FX-Gebührenvergleich.",
+      "open_tool_cta": "Rechner öffnen",
+      "partners_heading": "Empfohlene Automatisierungs-, Rechnungs- & Daten-Tools",
+      "suites_heading": "4 Spezialisierte Kalkulatoren für Cross-Border-Seller",
+      "nav_home": "Alle Rechner",
+      "nav_privacy": "Datenschutz",
+      "nav_about": "Methodik",
+      "nav_contact": "Tools & Hinweis",
+      "footer_note": "100% clientseitige Berechnung ohne Server-Upload • Verbindliche Zolltarifnummern bitte beim Zollamt oder Zollagenten prüfen."
+    },
+    {
+      "code": "es",
+      "hreflang": "es",
+      "path_prefix": "es",
+      "label": "Español",
+      "short_label": "ES",
+      "home_title": "MarginLedger Tools — Calculadora de Coste en Destino, Aranceles, IVA y Margen FBA",
+      "home_description": "Calculadoras gratuitas para vendedores de Shopify, Amazon FBA y Etsy en España, UE y EE. UU.: coste puesto en destino (CIF/FOB), aranceles, IVA de importación (21%), peso volumétrico y ROAS de equilibrio.",
+      "hero_kicker": "100% Local en tu Navegador • EN / JP / DE / ES",
+      "hero_title": "Calcula tu Coste Real en Destino, Aranceles, 21% IVA y ROAS de Equilibrio en Segundos",
+      "hero_subtitle": "Diseñado para marcas y vendedores cross-border que importan hacia España, Alemania, EE. UU., Reino Unido y Japón. Extrae el IVA del PVP automáticamente y compara el ahorro cambiario.",
+      "open_tool_cta": "Abrir Calculadora",
+      "partners_heading": "Herramientas Recomendadas de Automatización, Facturación y Datos",
+      "suites_heading": "4 Calculadoras Especializadas para Comercio Transfronterizo",
+      "nav_home": "Calculadoras",
+      "nav_privacy": "Privacidad",
+      "nav_about": "Metodología",
+      "nav_contact": "Herramientas y Aviso",
+      "footer_note": "Ejecución 100% en navegador sin subir archivos • Confirma la partida arancelaria HS definitiva con tu agente de aduanas."
+    }
+  ],
+  "affiliates": [
+    {
+      "id": "local-csv-invoice-auditor-pro",
+      "name": "Local CSV & Invoice Instant Auditor Pro",
+      "category": "Gumroad · 100% Offline Financial Auditor",
+      "commission_note": "One-Time Pro License · Zero Uploads",
+      "pitch": "Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.",
+      "url": "https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro",
+      "suites": ["matrix", "margin", "landed"]
+    },
+    {
+      "id": "opsguard-automation-pack",
+      "name": "OpsGuard Automation Pack (n8n & Make)",
+      "category": "Gumroad · E-Commerce Ops Guardrails",
+      "commission_note": "8 Production Automation Blueprints",
+      "pitch": "Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.",
+      "url": "https://havsoul.gumroad.com/l/opsguard-automation-pack",
+      "suites": ["margin", "matrix", "dimweight"]
+    },
+    {
+      "id": "global-tender-radar-mcp",
+      "name": "Global Gov Tender & Procurement Radar MCP",
+      "category": "Apify Actor · UK FTS & World Bank",
+      "commission_note": "Pay-Per-Event · JSON / CSV & MCP",
+      "pitch": "Monitor live global public procurement tenders and supply contracts from UK Find a Tender (OCDS) and World Bank Notices with clean structured exports.",
+      "url": "https://apify.com/devpulse_labs/global-tender-radar-mcp",
+      "suites": ["landed", "dimweight"]
+    },
+    {
+      "id": "us-startup-funding-radar-mcp",
+      "name": "US Startup Funding (Form D) & 8-K Radar MCP",
+      "category": "Apify Actor · SEC EDGAR API",
+      "commission_note": "Pay-Per-Event · B2B Lead Intel",
+      "pitch": "Track newly filed US startup fundings (SEC Form D) and 8-K corporate triggers via official SEC EDGAR APIs for B2B wholesale prospecting and market signals.",
+      "url": "https://apify.com/devpulse_labs/us-startup-funding-radar-mcp",
+      "suites": ["margin", "matrix"]
+    },
+    {
+      "id": "jp-de-freelance-tools",
+      "name": "JP & DE Freelance Tax & Invoice Tools",
+      "category": "Zero-Upload Web Suite · インボイス / §19 UStG",
+      "commission_note": "100% Free · Browser-Only",
+      "pitch": "Zero-upload Japanese Qualified Invoice (Tekikaku) and German Kleinunternehmer / VAT invoice compliance calculators for EU and Japan operators.",
+      "url": "https://allengoldon.github.io/jp-de-freelance-tools/",
+      "suites": ["landed", "margin"]
+    }
+  ],
+  "suites": [
+    {
+      "id": "landed",
+      "slug": "landed-cost-vat-duty",
+      "badge": "Customs & VAT",
+      "i18n": {
+        "en": {
+          "short_name": "Landed Cost & VAT/Tariff",
+          "title": "Cross-Border Landed Cost, Import Duty & VAT/GST Calculator",
+          "meta_description": "Calculate true unit landed cost across US (FOB/Section 321), Germany (19% MwSt/IOSS), Spain (21% IVA), UK (20% VAT), and Japan (10% JCT) with FX spread savings.",
+          "intro": "Compute exact customs value (CIF vs FOB), import duty, cascading import VAT/JCT/IVA, brokerage fees, reclaimable vs cash-out unit cost, and bank-vs-Wise FX wire savings.",
+          "reference_title": "2026 Cross-Border Customs Valuation & De Minimis Reference",
+          "reference_rows": [
+            ["United States (US)", "FOB (Goods Value)", "0% Federal VAT • $800 Section 321 note", "Customs duty assessed on FOB; Section 301/origin rules may exclude $800 exemption."],
+            ["Germany (DE / EU)", "CIF (Goods + Freight + Ins.)", "19% EUSt (Import VAT) • €150 IOSS duty threshold", "Import VAT applies on Goods + Freight + Insurance + Duty; VAT-registered firms reclaim EUSt."],
+            ["Spain (ES / EU)", "CIF (Goods + Freight + Ins.)", "21% IVA • €150 IOSS duty threshold", "Duty exempt under €150 B2C IOSS; 21% IVA still due on full landed tax base."],
+            ["Japan (JP)", "CIF (Goods + Freight + Ins.)", "10% JCT • ¥10,000 customs value exemption", "Personal/small parcels under ¥10,000 customs value (or 60% retail rule) may qualify except excluded goods."],
+            ["United Kingdom (UK)", "CIF (Goods + Freight + Ins.)", "20% VAT • £135 marketplace VAT rule", "Consignments <= £135 incur zero customs duty but 20% VAT collected at point of sale."]
+          ],
+          "faqs": [
+            {
+              "q": "Why does EU/Japan import VAT apply on top of shipping and import duty?",
+              "a": "Under WTO and EU/UK/JP customs rules, the import VAT/JCT tax base equals Customs Value (CIF) plus Import Duty. Calculating VAT only on factory cost understates cash required at the border by 15–30%."
+            },
+            {
+              "q": "What is the difference between Cash-Out Landed Cost and Ex-VAT Landed Cost?",
+              "a": "Cash-Out Landed Cost includes the import VAT you must pay at customs clearance. If your business is VAT-registered and sells locally, you reclaim input VAT on your return, so your true P&L COGS is the Ex-VAT Landed Cost."
+            }
+          ]
+        },
+        "jp": {
+          "short_name": "輸入原価・関税・消費税",
+          "title": "越境EC 輸入総原価（Landed Cost）・関税・輸入消費税シミュレーター",
+          "meta_description": "日本（消費税10%・1万円免税ルール）・米国（FOB/$800）・ドイツ（19% EUSt）・スペイン（21% IVA）・英国の輸入関税と総原価をブラウザ上で精密計算。",
+          "intro": "CIF（運賃・保険込）とFOB（米国基準）の違い、関税後の輸入消費税・VAT課税、通関手数料、さらに銀行送金スプレッド（3.5%）と低手数料FX（0.45%）の差額まで即時に算出します。",
+          "reference_title": "主要国・地域の課税標準と少額免税（De Minimis）基準",
+          "reference_rows": [
+            ["日本 (JP)", "CIF（商品＋国際運賃＋保険）", "輸入消費税 10% • 課税価格1万円以下免税", "課税価格が1万円以下の場合、原則関税・消費税免除（革製品・ニット等一部除外品目あり）。"],
+            ["米国 (US)", "FOB（商品代金のみ）", "連邦VAT 0% • $800 セクション321", "関税はFOB価格ベース。ただし原産地や追加関税対象品目は$800免税対象外となる場合があります。"],
+            ["ドイツ (DE / EU)", "CIF（商品＋運賃＋保険）", "輸入VAT 19% • €150 IOSS免税枠", "€150以下は関税免除でも19%の輸入VATは課税。VAT登録事業者は仕入税額控除が可能。"],
+            ["スペイン (ES / EU)", "CIF（商品＋運賃＋保険）", "輸入IVA 21% • €150 IOSS免税枠", "商品＋運賃＋関税の合計額に対して21%のIVAが課されます。"],
+            ["英国 (UK)", "CIF（商品＋運賃＋保険）", "VAT 20% • £135 ルール", "£135以下は関税ゼロですが、販売時点でのVAT 20%徴収義務が発生します。"]
+          ],
+          "faqs": [
+            {
+              "q": "なぜ輸入消費税やVATは「商品代金＋運賃＋関税」にかかるのですか？",
+              "a": "日本およびEU/UKの関税法上、輸入消費税・VATの課税標準は「CIF価格＋関税額」と定められているためです。商品原価だけで概算すると通関時の資金繰りが大きく狂います。"
+            },
+            {
+              "q": "「仕入VAT控除前（Cash-Out）」と「控除後（Ex-VAT）」はどう使い分けますか？",
+              "a": "通関時に実際に支払うキャッシュは控除前コストです。課税事業者として売上消費税・VATから控除できる場合は、控除後コストを利益率計算の原価として使います。"
+            }
+          ]
+        },
+        "de": {
+          "short_name": "Landed Cost, Zoll & EUSt",
+          "title": "Cross-Border Landed Cost, Zoll & Einfuhrumsatzsteuer (EUSt) Rechner",
+          "meta_description": "Berechnen Sie Zollwert (CIF/FOB), Zollabgaben, 19% deutsche Einfuhrumsatzsteuer, €150 IOSS-Grenze und FX-Ersparnis direkt im Browser.",
+          "intro": "Ermitteln Sie den exakten Zollwert, Drittlandszoll, die Kaskaden-EUSt (19% in DE / 21% in ES), Abfertigungsgebühren sowie die echte Stückkostenbasis vor und nach Vorsteuerabzug.",
+          "reference_title": "Zollwert- & Freigrenzen-Übersicht (DE / EU / US / JP / UK)",
+          "reference_rows": [
+            ["Deutschland (DE)", "CIF (Warenwert + Fracht + Vers.)", "19% EUSt • €150 Zollfreigrenze (IOSS)", "Unter €150 Sachwert zollfrei, 19% EUSt fällt ab dem ersten Euro an; vorsteuerabzugsberechtigt."],
+            ["Spanien (ES)", "CIF (Warenwert + Fracht + Vers.)", "21% IVA • €150 IOSS-Grenze", "Bemessungsgrundlage für 21% IVA ist CIF-Wert zzgl. erhobenem Zoll."],
+            ["USA (US)", "FOB (Nur Warenwert)", "0% Bundes-MwSt • $800 De Minimis", "Zollbemessung auf FOB; Section-301-Sonderzölle können Ausnahmen einschränken."],
+            ["Japan (JP)", "CIF (Warenwert + Fracht + Vers.)", "10% JCT • ¥10.000 Freigrenze", "Bei Sendungen unter ¥10.000 Zollwert häufig zoll- und steuerfrei (Ausnahmen bei Textilien/Leder)."],
+            ["Großbritannien (UK)", "CIF (Warenwert + Fracht + Vers.)", "20% VAT • £135 Marktplatzregel", "Bis £135 zollfrei, jedoch 20% UK VAT direkt am Point of Sale."]
+          ],
+          "faqs": [
+            {
+              "q": "Warum wird die 19% EUSt auch auf Fracht und Zoll berechnet?",
+              "a": "Nach EU-Zollrecht (§ 11 UStG) gehören Beförderungskosten bis zum ersten inländischen Bestimmungsort sowie der Zollbetrag zur Bemessungsgrundlage der Einfuhrumsatzsteuer."
+            },
+            {
+              "q": "Welchen Wert nutze ich für die Amazon-FBA-Margenkalkulation?",
+              "a": "Vorsteuerabzugsberechtigte Unternehmen rechnen in der GuV mit den Landed Costs exklusive EUSt (Ex-VAT), planen für die Liquidität aber den Cash-Out-Wert inklusive EUSt ein."
+            }
+          ]
+        },
+        "es": {
+          "short_name": "Coste en Destino e IVA",
+          "title": "Calculadora de Coste en Destino, Aranceles e IVA de Importación",
+          "meta_description": "Calcula valor en aduana (CIF/FOB), arancel, 21% IVA España / 19% Alemania / 10% Japón, umbral IOSS €150 y ahorro en cambio de divisas.",
+          "intro": "Obtén el desglose exacto de valor CIF/FOB, aranceles, IVA en cascada sobre flete y arancel, gestión aduanera y coste unitario con o sin IVA deducible.",
+          "reference_title": "Tabla Comparativa de Aduanas y Umbrales De Minimis",
+          "reference_rows": [
+            ["España (ES / UE)", "CIF (Producto + Flete + Seguro)", "21% IVA • Umbral arancelario €150", "Exento de arancel <= €150 bajo IOSS, pero el 21% de IVA aplica siempre sobre CIF + arancel."],
+            ["Alemania (DE / UE)", "CIF (Producto + Flete + Seguro)", "19% MwSt • Umbral €150 IOSS", "Empresas registradas en IVA recuperan la cuota de importación en su declaración periódica."],
+            ["Estados Unidos (US)", "FOB (Solo mercancía)", "0% IVA federal • $800 Sección 321", "Aduana estadounidense valora sobre FOB; mercancía sujeta a aranceles adicionales puede quedar excluida."],
+            ["Japón (JP)", "CIF (Producto + Flete + Seguro)", "10% JCT • Exención ¥10,000", "Envíos bajo ¥10,000 de valor aduanero suelen quedar exentos salvo categorías restringidas."],
+            ["Reino Unido (UK)", "CIF (Producto + Flete + Seguro)", "20% VAT • Regla £135", "Envíos <= £135 sin arancel, con cobro de 20% VAT en checkout."]
+          ],
+          "faqs": [
+            {
+              "q": "¿Por qué el IVA de importación se calcula sobre el flete y el arancel?",
+              "a": "La normativa aduanera de la UE, Reino Unido y Japón exige sumar al valor de la mercancía el flete internacional, seguro y aranceles antes de aplicar el tipo de IVA."
+            },
+            {
+              "q": "¿Cuánto cuesta pagar a proveedores por transferencia bancaria tradicional?",
+              "a": "Los bancos comerciales suelen aplicar un margen cambiario oculto del 3% al 4%. Usar cuentas multidivisa con tipo medio de mercado reduce ese sobrecoste por debajo del 0.5%."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dimweight",
+      "slug": "dimensional-weight-calculator",
+      "badge": "Freight & CBM",
+      "i18n": {
+        "en": {
+          "short_name": "Dimensional Weight & CBM",
+          "title": "Volumetric / Dimensional Weight, CBM & Carton Packaging Optimizer",
+          "meta_description": "Calculate DHL/FedEx/UPS/Amazon FBA dimensional weight (cm/5000, in/139), CBM container capacity, and freight savings from trimming 1 cm off carton dimensions.",
+          "intro": "Prevent surprise air-express dimensional weight surcharges. Compare actual vs volumetric billable weight, calculate total CBM and 20ft/40ft container fit, and simulate shrinking carton dimensions by 1 cm.",
+          "reference_title": "Standard Carrier Dimensional Weight Divisors",
+          "reference_rows": [
+            ["DHL / FedEx / UPS Air Express", "5,000 (cm³ / kg)", "139 (in³ / lb)", "Standard global air courier billing divisor; always rounded up per carrier rules."],
+            ["IATA Air Cargo (Consolidators)", "6,000 (cm³ / kg)", "166 (in³ / lb)", "Common airport-to-airport freight forwarder volumetric ratio (1 CBM = 166.67 kg)."],
+            ["Amazon FBA US Inbound/Outbound", "N/A (use inches)", "139 (in³ / lb)", "Applied to Large Standard and Oversize tiers when dim weight exceeds unit weight."],
+            ["Ocean LCL Freight", "1 CBM = 1,000 kg", "35.315 ft³ = 1 CBM", "LCL bills per W/M (Weight or Measure, whichever is greater, 1 CBM min)."]
+          ],
+          "faqs": [
+            {
+              "q": "Why did my air shipping invoice double when shipping lightweight pillows or boxes?",
+              "a": "Couriers bill on whichever is higher: Actual Gross Weight or Volumetric Weight (L × W × H ÷ 5000). A bulky lightweight carton triggers a high dimensional weight penalty."
+            },
+            {
+              "q": "How much can trimming 1 cm per box side actually save?",
+              "a": "Because volume scales cubically, trimming 1 cm off a 40×30×30 cm carton cuts volume by nearly 9%, frequently dropping billable weight below the next pricing tier."
+            }
+          ]
+        },
+        "jp": {
+          "short_name": "容積重量・CBM計算",
+          "title": "容積重量（ディメンショナルウェイト）・CBM・梱包サイズ最適化計算機",
+          "meta_description": "DHL/FedEx/UPS（÷5000）や航空貨物（÷6000）、Amazon FBA向けの容積重量・請求重量・CBM・20ft/40ftコンテナ積載数と1cm削減時の運賃節約額を計算。",
+          "intro": "軽量でかさばる商品の国際送料が跳ね上がる原因となる「容積重量（Volumetric Weight）」を即座に判定。梱包を各辺1cm小さくした場合のコスト削減額も自動試算します。",
+          "reference_title": "主要キャリア別 容積重量除数（Divisor）一覧",
+          "reference_rows": [
+            ["DHL / FedEx / UPS 国際宅配", "5,000 (cm³ / kg)", "139 (in³ / lb)", "実重量と容積重量の重い方が請求重量（切り上げ単位はキャリア規定）。"],
+            ["IATA 航空混載貨物 (フォワーダー)", "6,000 (cm³ / kg)", "166 (in³ / lb)", "1 CBM = 約166.67 kg 換算の航空貨物標準レート。"],
+            ["Amazon FBA 米国標準", "インチ基準", "139 (in³ / lb)", "米国FBAの大型・標準サイズ判定で実重量を上回る場合に適用。"],
+            ["海上LCL混載", "1 CBM = 1,000 kg", "35.315 ft³ = 1 CBM", "容積（M3）または重量（トン）の大きい方で課金（W/M方式）。"]
+          ],
+          "faqs": [
+            {
+              "q": "実重量が軽いのに国際送料が高いのはなぜですか？",
+              "a": "クーリエ各社は「実重量」と「容積重量（縦×横×高さ÷5000）」のうち重い方を請求重量とします。緩衝材や空きスペースを減らすだけで送料を大幅に圧縮できます。"
+            },
+            {
+              "q": "各辺を1cm詰めるだけで本当に送料は下がりますか？",
+              "a": "体積は3辺の積で増減するため、40×30×30cmの箱を各辺1cm縮めるだけで容積が約9%減少します。"
+            }
+          ]
+        },
+        "de": {
+          "short_name": "Volumengewicht & CBM",
+          "title": "Volumengewicht (Dimensional Weight), CBM & Karton-Optimierer",
+          "meta_description": "Berechnen Sie das Volumengewicht für DHL, FedEx, UPS (L×B×H/5000), Luftfracht (/6000), Amazon FBA, CBM-Containerkapazität und Einsparungen bei 1 cm kleinerem Karton.",
+          "intro": "Vermeiden Sie teure Volumengewicht-Zuschläge im Luftfracht- und Expressversand. Vergleichen Sie Ist-Gewicht mit Abrechnungsgewicht und simulieren Sie sofort die Ersparnis durch 1 cm kompaktere Verpackung.",
+          "reference_title": "Gängige Volumengewicht-Divisoren nach Versandart",
+          "reference_rows": [
+            ["DHL Express / FedEx / UPS", "5.000 (cm³ / kg)", "139 (in³ / lb)", "Standard-Kurierdivisor; abgerechnet wird der höhere Wert aus Ist- und Volumengewicht."],
+            ["IATA Luftfracht (Spedition)", "6.000 (cm³ / kg)", "166 (in³ / lb)", "Klassische Luftfracht-Parität (1 CBM = 166,67 kg)."],
+            ["Amazon FBA US", "Zoll-System", "139 (in³ / lb)", "Relevant für US-FBA-Größenklassen und Gebührenstufen."],
+            ["Seefracht LCL", "1 CBM = 1.000 kg", "35,315 ft³ = 1 CBM", "Abrechnung nach W/M (Weight or Measurement, mind. 1 CBM)."]
+          ],
+          "faqs": [
+            {
+              "q": "Wann greift das Volumengewicht beim Versand?",
+              "a": "Immer dann, wenn (Länge × Breite × Höhe) ÷ Divisor größer ist als das tatsächliche Bruttogewicht auf der Waage."
+            },
+            {
+              "q": "Wie stark wirkt sich 1 cm weniger Kartonhöhe aus?",
+              "a": "Da sich die Maße multiplizieren, spart bereits 1 cm pro Seite bei mittelgroßen Versandkartons oft 7–12% abrechnungsrelevantes Volumengewicht."
+            }
+          ]
+        },
+        "es": {
+          "short_name": "Peso Volumétrico y CBM",
+          "title": "Calculadora de Peso Volumétrico, CBM y Optimización de Cajas",
+          "meta_description": "Calcula el peso volumétrico de DHL/FedEx/UPS (/5000), carga aérea (/6000), Amazon FBA (/139), metros cúbicos CBM y ahorro al reducir 1 cm tu embalaje.",
+          "intro": "Evita recargos inesperados por peso dimensional en envíos aéreos y couriers. Compara peso real vs facturable, calcula capacidad en contenedores 20ft/40ft y simula reducir 1 cm cada lado de la caja.",
+          "reference_title": "Divisores Estándar de Peso Volumétrico por Transportista",
+          "reference_rows": [
+            ["DHL / FedEx / UPS Express", "5,000 (cm³ / kg)", "139 (in³ / lb)", "Estándar courier internacional; se factura el mayor entre peso real y volumétrico."],
+            ["Carga Aérea IATA", "6,000 (cm³ / kg)", "166 (in³ / lb)", "Equivalencia transitaria estándar (1 CBM = 166.67 kg)."],
+            ["Amazon FBA EE. UU.", "Pulgadas", "139 (in³ / lb)", "Usado en tarifas logísticas de EE. UU. cuando el volumen supera al peso físico."],
+            ["Marítimo LCL", "1 CBM = 1,000 kg", "35.315 ft³ = 1 CBM", "Facturación W/M (peso o volumen, el mayor)."]
+          ],
+          "faqs": [
+            {
+              "q": "¿Por qué me cobran más kilos de los que marca la báscula?",
+              "a": "Las empresas de paquetería cobran por el espacio que ocupa la caja en el avión. Si L×A×H ÷ 5000 supera el peso real, pagarás por el peso volumétrico."
+            },
+            {
+              "q": "¿Cuánto ahorro optimizando 1 cm el tamaño del cartón master?",
+              "a": "El volumen es cúbico: recortar apenas 1 cm por cara puede reducir entre un 7% y un 12% el peso facturable en cajas ligeras."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "margin",
+      "slug": "marketplace-margin-roas",
+      "badge": "FBA & ROAS",
+      "i18n": {
+        "en": {
+          "short_name": "FBA / Shopify Margin & ROAS",
+          "title": "Amazon FBA, Shopify & Etsy Net Margin, VAT-Inclusive & Break-Even ROAS Calculator",
+          "meta_description": "Calculate true net profit, ROI on landed cost, break-even ROAS, max allowable CPA, and exact target retail price with automatic VAT extraction for EU/JP/UK/US sellers.",
+          "intro": "Stop confusing gross markup with net margin. Extracts embedded VAT (19% DE / 21% ES / 10% JP / 20% UK) before deducting Amazon referral fees on gross price, FBA/3PL fulfillment, returns, and ad spend—plus solves the exact retail price for your target margin.",
+          "reference_title": "Marketplace Fee & VAT Pricing Mechanics",
+          "reference_rows": [
+            ["Amazon FBA (US / EU / JP)", "10%–15% on Gross Price", "Pick & Pack + Monthly Storage", "Amazon referral fees apply to the VAT-inclusive gross selling price, not net ex-VAT revenue."],
+            ["Shopify DTC + Payments", "2.4%–2.9% + $0.30/tx", "3PL Pick & Pack + Paid Ads", "Lower platform take-rate, but requires budgeting CAC / Ad CPA and break-even ROAS carefully."],
+            ["Etsy Marketplace", "6.5% Tx + ~3%+$0.25 Pay", "$0.20 listing + optional 12–15% Offsite Ads", "Offsite ads fees trigger automatically for shops over $10k/yr when attributed."],
+            ["VAT-Inclusive Retail Trap", "Net Rev = Gross ÷ (1 + VAT)", "e.g. €29.99 @ 19% = €25.20 Net", "Deducting 19% directly from €29.99 understates net revenue; dividing by 1.19 is exact."]
+          ],
+          "faqs": [
+            {
+              "q": "What is Break-Even ROAS and why does it matter?",
+              "a": "Break-Even ROAS = Gross Selling Price ÷ Profit Before Ads. If your product sells for $40 and has $12 profit before ads, your Break-Even ROAS is 3.33x (meaning every $1 of ads must generate at least $3.33 in sales to avoid losing money)."
+            },
+            {
+              "q": "Does Amazon charge its 15% referral fee before or after VAT?",
+              "a": "In EU, UK, and Japan, Amazon calculates its referral percentage on the total VAT-inclusive buyer price, while you remit VAT out of your gross proceeds—squeezing net margin if you forget to model both."
+            }
+          ]
+        },
+        "jp": {
+          "short_name": "FBA・Shopify利益率 & ROAS",
+          "title": "Amazon FBA / Shopify / Etsy 純利益率・損益分岐ROAS・目標価格逆算計算機",
+          "meta_description": "税込販売価格からの消費税・VAT自動分離、Amazon販売手数料（税込基準）、FBA配送代行手数料、返品率、広告CPAを加味した純利益・ROI・損益分岐ROASと目標利益率からの逆算販売価格を算出。",
+          "intro": "「売価から粗利を引いただけの甘い計算」を卒業。税込売価から消費税・VATを正しく割り戻した上で、グロスの売価にかかるプラットフォーム手数料・FBA発送費・広告費を差し引き、純利益・損益分岐ROAS・目標利益率達成価格を即時に逆算します。",
+          "reference_title": "主要ECチャネルの手数料構造と税込計算のポイント",
+          "reference_rows": [
+            ["Amazon FBA (JP / US / EU)", "販売手数料 8%–15%（税込価格基準）", "FBA配送代行費＋保管料", "販売手数料は税抜売上ではなく顧客支払総額（税込）に対して課金される点に注意。"],
+            ["Shopify 自社EC", "決済手数料 3.25%–3.6%前後", "3PL出荷費＋広告獲得単価 (CPA)", "モール手数料が低い分、広告ROASとLTVの管理が利益の鍵になります。"],
+            ["Etsy 越境ハンドメイド", "取引手数料 6.5% + 決済手数料", "出品料 + オフサイト広告費(12–15%)", "海外バイヤー向け販売では為替とオフサイト広告適用有無で利益が大きく変わります。"],
+            ["税込価格の正しい割り戻し", "税抜売上 = 税込売価 ÷ (1 + 税率)", "例: ¥3,300 ÷ 1.10 = ¥3,000", "税込価格に10%を掛けるのではなく、1.10で割るのが正確な会計処理です。"]
+          ],
+          "faqs": [
+            {
+              "q": "損益分岐ROAS（Break-Even ROAS）とは何ですか？",
+              "a": "「販売価格 ÷ 広告費控除前利益」で計算される、広告が赤字にならない最低限の広告費用対効果です。たとえば販売価格4,000円で広告前利益が1,000円なら、損益分岐ROASは4.0倍（400%）です。"
+            },
+            {
+              "q": "目標利益率を満たす販売価格はどうやって逆算していますか？",
+              "a": "消費税の割り戻しと、税込価格に比例する販売手数料率を連立方程式で厳密に解くことで、誤差のない推奨売価を1回で算出しています。"
+            }
+          ]
+        },
+        "de": {
+          "short_name": "FBA / Shopify Marge & ROAS",
+          "title": "Amazon FBA, Shopify & Etsy Netto-Marge, Break-Even-ROAS & Preisrechner",
+          "meta_description": "Berechnen Sie Netto-Umsatz exkl. 19% MwSt, Amazon-Verkaufsgebühr auf Brutto-VK, FBA-Gebühren, Retourenquote, Break-Even-ROAS und den exakten Ziel-Verkaufspreis.",
+          "intro": "Schluss mit falschen Brutto-Kalkulationen: Trennt automatisch die enthaltene MwSt (19% DE / 21% ES) ab, berechnet Plattformgebühren korrekt auf den Brutto-VK und ermittelt Break-Even-ROAS, maximalen CPA sowie den exakten Verkaufspreis für Ihre Wunschmarge.",
+          "reference_title": "Marktplatz-Gebührenlogik & Brutto/Netto-Falle",
+          "reference_rows": [
+            ["Amazon FBA EU / DE", "8%–15% auf Brutto-VK", "FBA-Versand + Lagergebühr", "Amazon berechnet die Verkaufsgebühr immer auf den Brutto-Endkundenpreis inklusive MwSt."],
+            ["Shopify DTC", "ca. 2,4%–2,9% + €0,25–€0,30", "3PL-Fulfillment + Ads (CPA)", "Niedrigere Plattformkosten, jedoch stark abhängig vom erreichbaren ROAS."],
+            ["Etsy Marktplatz", "6,5% Transaktion + Payment", "Listing + optional 12–15% Offsite Ads", "Ab $10.000 Jahresumsatz werden Offsite-Ads-Gebühren automatisch fällig."],
+            ["MwSt-Herausrechnung", "Netto = Brutto ÷ (1 + MwSt)", "z.B. €29,99 ÷ 1,19 = €25,20", "Wer 19% direkt vom Brutto abzieht, rechnet systematisch falsch."]
+          ],
+          "faqs": [
+            {
+              "q": "Wie berechnet sich der Break-Even-ROAS?",
+              "a": "Break-Even-ROAS = Brutto-VK ÷ Deckungsbeitrag vor Werbekosten. Bei €30 VK und €10 Gewinn vor Ads liegt der Break-Even-ROAS bei 3,00x (entspricht max. €10 CPA)."
+            },
+            {
+              "q": "Berücksichtigt der Zielpreis-Rechner auch die MwSt?",
+              "a": "Ja. Die geschlossene Formel löst gleichzeitig nach der herauszurechnenden Umsatzsteuer und der prozentualen Brutto-Marktplatzgebühr auf."
+            }
+          ]
+        },
+        "es": {
+          "short_name": "Margen FBA / Shopify y ROAS",
+          "title": "Calculadora de Margen Neto Amazon FBA / Shopify, ROAS de Equilibrio y PVP Objetivo",
+          "meta_description": "Calcula ingresos netos sin IVA (21% ES / 19% DE), comisiones sobre PVP bruto, logística FBA, devoluciones, ROAS de equilibrio y precio óptimo para tu margen objetivo.",
+          "intro": "Evita sobreestimar márgenes al vender con IVA incluido. Extrae el IVA del PVP automáticamente, aplica la comisión del marketplace sobre el precio bruto y calcula tu ROAS de equilibrio, CPA máximo y PVP objetivo exacto.",
+          "reference_title": "Estructura de Comisiones y Cálculo Neto Sin IVA",
+          "reference_rows": [
+            ["Amazon FBA UE / ES", "8%–15% sobre PVP Bruto", "Tarifa logística FBA + almacén", "Amazon aplica su comisión porcentual sobre el precio total con IVA incluido."],
+            ["Shopify DTC", "2.4%–2.9% + €0.25–€0.30", "3PL + Coste de Adquisición (CPA)", "Mayor margen bruto antes de publicidad; clave vigilar el ROAS real."],
+            ["Etsy Marketplace", "6.5% Venta + Pago", "Listado + 12–15% Offsite Ads", "El coste de anuncios externos impacta fuertemente la rentabilidad neta."],
+            ["Extracción exacta de IVA", "Base = PVP ÷ (1 + IVA)", "Ej: €29.99 ÷ 1.21 = €24.79", "Dividir por 1.21 es la única forma exacta de obtener la base imponible neta."]
+          ],
+          "faqs": [
+            {
+              "q": "¿Qué es el ROAS de equilibrio (Break-Even ROAS)?",
+              "a": "Es el retorno publicitario mínimo para no perder dinero: PVP Bruto ÷ Beneficio antes de anuncios. Si vendes a €40 y te quedan €10 antes de ads, necesitas al menos 4.00x ROAS."
+            },
+            {
+              "q": "¿Cómo calcula el sistema el PVP recomendado para un margen objetivo?",
+              "a": "Resuelve una ecuación exacta que incluye el descuento del IVA sobre la base neta y el porcentaje de comisión del canal sobre el precio bruto."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "matrix",
+      "slug": "multi-currency-sku-matrix",
+      "badge": "Batch & CSV",
+      "i18n": {
+        "en": {
+          "short_name": "Multi-Currency SKU Matrix",
+          "title": "Multi-Currency Cross-Border SKU Margin Matrix & RFC-4180 CSV Exporter",
+          "meta_description": "Compare landed cost, net margin %, break-even ROAS, and FX spread savings across US, EU (DE/ES), UK, and Japan SKUs in one batch table with instant Excel CSV export.",
+          "intro": "Evaluate your entire cross-border catalog side by side across USD, EUR, JPY, and GBP. Edit SKUs inline, inspect blended portfolio margin and total FX wire savings, and export an Excel-safe UTF-8 CSV.",
+          "reference_title": "Portfolio Margin & FX Optimization Benchmarks",
+          "reference_rows": [
+            ["Healthy Net Margin (Post-Ad)", "18% – 30%", "Target after landed COGS, fees, returns, and PPC", "Below 12% leaves almost zero buffer for freight spikes or seasonal CPC inflation."],
+            ["Minimum Landed ROI", ">= 80% – 120%", "Net Profit ÷ Unit Landed Cost", "Protects working capital during 45–75 day ocean freight + inventory lead times."],
+            ["FX Remittance Spread", "0.4% – 0.5% vs 3.5%", "Multi-currency account vs commercial bank wire", "Saving 3% on factory wires flows 100% straight to bottom-line net profit."],
+            ["Excel CSV Encoding", "UTF-8 BOM (\\uFEFF)", "RFC-4180 + formula-injection guard", "Opens cleanly in Excel across EN, JP, DE, and ES locales without garbled characters."]
+          ],
+          "faqs": [
+            {
+              "q": "Are my SKU unit costs or supplier pricing uploaded when I export CSV?",
+              "a": "No. The batch matrix and RFC-4180 CSV blob generator run 100% inside local JavaScript memory using browser Blob downloads."
+            },
+            {
+              "q": "Can I mix US (USD), Germany (EUR), and Japan (JPY) SKUs in one matrix?",
+              "a": "Yes. Each row carries its own market currency, VAT-inclusive toggle, duty rate, and FX rate, while blended margins and savings help spot your highest-ROI markets."
+            }
+          ]
+        },
+        "jp": {
+          "short_name": "多通貨SKU一括比較・CSV",
+          "title": "多通貨 越境SKU利益マトリクス＆Excel対応CSV出力ツール",
+          "meta_description": "米国(USD)・ドイツ(EUR)・スペイン(EUR)・日本(JPY)など複数市場のSKUを一括比較。輸入原価・純利益率・損益分岐ROAS・為替手数料削減額を一覧化しUTF-8 BOM付CSVで出力。",
+          "intro": "複数SKU・複数通貨（USD / EUR / JPY / GBP）の採算性を1つのテーブルで横並び比較。ブラウザ上で編集・再計算し、文字化けしないUTF-8 BOM付きCSVとしてワンクリック保存できます。",
+          "reference_title": "越境ECポートフォリオ健全性ベンチマーク",
+          "reference_rows": [
+            ["広告後 純利益率の目安", "18% – 30%", "関税・FBA費・返品・広告費控除後", "12%未満は運賃高騰や広告CPC上昇で容易に赤字転落する危険水準です。"],
+            ["投下原価ROIの目安", "80% – 120%以上", "純利益 ÷ 輸入総原価", "海上輸送＋在庫回転（45〜75日）の運転資金効率を守る基準です。"],
+            ["外貨送金スプレッド差", "0.45% vs 3.5%", "Wise等の低コスト送金 vs 銀行電信送金", "仕入代金3%の為替コスト削減は、そのまま純利益の上乗せになります。"],
+            ["CSV出力仕様", "UTF-8 BOM付", "RFC-4180準拠・数式インジェクション対策", "日本語Excelでも文字化けせず安全に開けます。"]
+          ],
+          "faqs": [
+            {
+              "q": "SKUリストや仕入原価が外部に送信されることはありませんか？",
+              "a": "一切ありません。一括計算とCSVファイルの生成はすべてブラウザ内のローカルメモリだけで完結します。"
+            },
+            {
+              "q": "異なる通貨のSKUを混在させて比較できますか？",
+              "a": "はい。行ごとに仕向国・通貨・関税率・VAT率・税込設定を個別に設定でき、全SKUの加重平均利益率も確認できます。"
+            }
+          ]
+        },
+        "de": {
+          "short_name": "Multi-Währungs-SKU-Matrix",
+          "title": "Multi-Währungs-SKU-Margenmatrix & Excel-CSV-Export",
+          "meta_description": "Vergleichen Sie Landed Costs, Netto-Margen, Break-Even-ROAS und FX-Einsparungen für US-, DE-, ES- und JP-SKUs in einer Batch-Tabelle mit UTF-8 CSV-Export.",
+          "intro": "Analysieren Sie Ihr gesamtes Cross-Border-Sortiment in USD, EUR, JPY und GBP parallel. Zeilen direkt bearbeiten, gewichtete Portfoliomarge prüfen und als saubere UTF-8-BOM-CSV für Excel exportieren.",
+          "reference_title": "Portfolio-Benchmarks für Cross-Border-Marken",
+          "reference_rows": [
+            ["Gesunde Netto-Marge", "18% – 30%", "Nach Landed Cost, Gebühren & Ads", "Unter 12% besteht kaum Puffer bei Fracht- oder CPC-Sprüngen."],
+            ["Mindest-ROI auf Wareneinsatz", ">= 80% – 120%", "Nettogewinn ÷ Landed Cost", "Sichert Cashflow bei 45–75 Tagen Seefracht- und Lagerlaufzeit."],
+            ["FX-Spread-Optimierung", "0,45% vs. 3,5%", "Multi-Währungs-Konto vs. Hausbank", "Jedes Prozent gesparter Wechselkursgebühr fließt direkt ins EBIT."],
+            ["Excel-CSV-Standard", "UTF-8 mit BOM", "RFC-4180 + Formel-Schutz", "Sichere Darstellung von €, ¥, Umlauten und Akzenten in Excel."]
+          ],
+          "faqs": [
+            {
+              "q": "Werden meine Einkaufspreise beim CSV-Export hochgeladen?",
+              "a": "Nein. Alle Berechnungen und die Erstellung der CSV-Datei erfolgen ausschließlich lokal in Ihrem Browser."
+            },
+            {
+              "q": "Kann ich Netto- und Brutto-Märkte gleichzeitig vergleichen?",
+              "a": "Ja, jede SKU-Zeile besitzt ein eigenes Flag für inklusive MwSt (DE/ES/JP/UK) oder exklusive Sales Tax (US)."
+            }
+          ]
+        },
+        "es": {
+          "short_name": "Matriz Multi-Divisa SKU",
+          "title": "Matriz Multi-Divisa de Márgenes por SKU y Exportador CSV",
+          "meta_description": "Compara costes en destino, margen neto %, ROAS de equilibrio y ahorro FX entre SKUs de EE. UU., España, Alemania y Japón con exportación CSV compatible con Excel.",
+          "intro": "Evalúa todo tu catálogo internacional en USD, EUR, JPY y GBP en una sola tabla. Edita cada SKU al instante y exporta un archivo CSV con codificación UTF-8 BOM listo para Excel.",
+          "reference_title": "Indicadores de Salud Financiera en Catálogo Cross-Border",
+          "reference_rows": [
+            ["Margen Neto Saludable", "18% – 30%", "Tras aranceles, FBA, devoluciones y ads", "Por debajo del 12% cualquier subida de flete o CPC elimina el beneficio."],
+            ["ROI Mínimo sobre Stock", ">= 80% – 120%", "Beneficio Neto ÷ Coste en Destino", "Necesario para financiar ciclos de tránsito marítimo de 45–75 días."],
+            ["Ahorro en Tipo de Cambio", "0.45% vs 3.5%", "Cuenta multidivisa vs banca tradicional", "El ahorro cambiario al pagar a proveedores va íntegro al beneficio neto."],
+            ["Exportación CSV Segura", "UTF-8 BOM", "RFC-4180 + protección de fórmulas", "Compatible con configuraciones regionales de Excel en ES, DE, JP y EN."]
+          ],
+          "faqs": [
+            {
+              "q": "¿Se guardan mis costes de proveedor en algún servidor?",
+              "a": "Nunca. Todo el procesamiento ocurre en la memoria de tu navegador sin peticiones de red externas."
+            },
+            {
+              "q": "¿Puedo mezclar SKUs con IVA incluido y sin IVA en la tabla?",
+              "a": "Sí. Cada fila permite configurar de forma independiente el país, moneda, arancel, IVA y si el PVP incluye impuestos."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

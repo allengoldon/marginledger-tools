@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon FBA, Shopify &amp; Etsy Net Margin, VAT-Inclusive &amp; Break-Even ROAS Calculator | MarginLedger Tools</title>
+  <meta name="description" content="Calculate true net profit, ROI on landed cost, break-even ROAS, max allowable CPA, and exact target retail price with automatic VAT extraction for EU/JP/UK/US sellers.">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Amazon FBA, Shopify & Etsy Net Margin, VAT-Inclusive & Break-Even ROAS Calculator", "url": "https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Break-Even ROAS and why does it matter?", "acceptedAnswer": {"@type": "Answer", "text": "Break-Even ROAS = Gross Selling Price ÷ Profit Before Ads. If your product sells for $40 and has $12 profit before ads, your Break-Even ROAS is 3.33x (meaning every $1 of ads must generate at least $3.33 in sales to avoid losing money)."}}, {"@type": "Question", "name": "Does Amazon charge its 15% referral fee before or after VAT?", "acceptedAnswer": {"@type": "Answer", "text": "In EU, UK, and Japan, Amazon calculates its referral percentage on the total VAT-inclusive buyer price, while you remit VAT out of your gross proceeds—squeezing net margin if you forget to model both."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">All Calculators</a>
+        <a href="../../about/">Methodology</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../contact/">Tools &amp; Disclosure</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill active" href="./" hreflang="en">EN</a><a class="lang-pill" href="../../jp/tools/marketplace-margin-roas/" hreflang="ja">JP</a><a class="lang-pill" href="../../de/tools/marketplace-margin-roas/" hreflang="de">DE</a><a class="lang-pill" href="../../es/tools/marketplace-margin-roas/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">FBA &amp; ROAS • EN</span>
+      <h1>Amazon FBA, Shopify &amp; Etsy Net Margin, VAT-Inclusive &amp; Break-Even ROAS Calculator</h1>
+      <p>Stop confusing gross markup with net margin. Extracts embedded VAT (19% DE / 21% ES / 10% JP / 20% UK) before deducting Amazon referral fees on gross price, FBA/3PL fulfillment, returns, and ad spend—plus solves the exact retail price for your target margin.</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="margin">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-margin-en">Responsive Display Ad Placement (tool-margin-en) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="Marketplace Fee &amp; VAT Pricing Mechanics">
+      <h2 class="section-title">Marketplace Fee &amp; VAT Pricing Mechanics</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>Amazon FBA (US / EU / JP)</td><td>10%–15% on Gross Price</td><td>Pick &amp; Pack + Monthly Storage</td><td>Amazon referral fees apply to the VAT-inclusive gross selling price, not net ex-VAT revenue.</td></tr>
+            <tr><td>Shopify DTC + Payments</td><td>2.4%–2.9% + $0.30/tx</td><td>3PL Pick &amp; Pack + Paid Ads</td><td>Lower platform take-rate, but requires budgeting CAC / Ad CPA and break-even ROAS carefully.</td></tr>
+            <tr><td>Etsy Marketplace</td><td>6.5% Tx + ~3%+$0.25 Pay</td><td>$0.20 listing + optional 12–15% Offsite Ads</td><td>Offsite ads fees trigger automatically for shops over $10k/yr when attributed.</td></tr>
+            <tr><td>VAT-Inclusive Retail Trap</td><td>Net Rev = Gross ÷ (1 + VAT)</td><td>e.g. €29.99 @ 19% = €25.20 Net</td><td>Deducting 19% directly from €29.99 understates net revenue; dividing by 1.19 is exact.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>What is Break-Even ROAS and why does it matter?</h3>
+          <p>Break-Even ROAS = Gross Selling Price ÷ Profit Before Ads. If your product sells for $40 and has $12 profit before ads, your Break-Even ROAS is 3.33x (meaning every $1 of ads must generate at least $3.33 in sales to avoid losing money).</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does Amazon charge its 15% referral fee before or after VAT?</h3>
+          <p>In EU, UK, and Japan, Amazon calculates its referral percentage on the total VAT-inclusive buyer price, while you remit VAT out of your gross proceeds—squeezing net margin if you forget to model both.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="Recommended Seller Automation, Invoice &amp; Data Tools">
+      <h2 class="section-title">Recommended Seller Automation, Invoice &amp; Data Tools</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · E-Commerce Ops Guardrails · 8 Production Automation Blueprints</div>
+            <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
+            <p>Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · SEC EDGAR API · Pay-Per-Event · B2B Lead Intel</div>
+            <h3>US Startup Funding (Form D) &amp; 8-K Radar MCP</h3>
+            <p>Track newly filed US startup fundings (SEC Form D) and 8-K corporate triggers via official SEC EDGAR APIs for B2B wholesale prospecting and market signals.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/us-startup-funding-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Zero-Upload Web Suite · インボイス / §19 UStG · 100% Free · Browser-Only</div>
+            <h3>JP &amp; DE Freelance Tax &amp; Invoice Tools</h3>
+            <p>Zero-upload Japanese Qualified Invoice (Tekikaku) and German Kleinunternehmer / VAT invoice compliance calculators for EU and Japan operators.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://allengoldon.github.io/jp-de-freelance-tools/" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — Offline-ready static calculator suite • Zero server uploads • Verify final customs classifications with a licensed customs broker.</div>
+      <div>
+        <a href="../../about/">Methodology</a> ·
+        <a href="../../privacy/">Privacy</a> ·
+        <a href="../../contact/">Tools &amp; Disclosure</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "en";</script>
+  <script src="../../assets/landed-cost-core.js" defer></script>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>

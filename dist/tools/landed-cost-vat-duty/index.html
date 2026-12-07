@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cross-Border Landed Cost, Import Duty &amp; VAT/GST Calculator | MarginLedger Tools</title>
+  <meta name="description" content="Calculate true unit landed cost across US (FOB/Section 321), Germany (19% MwSt/IOSS), Spain (21% IVA), UK (20% VAT), and Japan (10% JCT) with FX spread savings.">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cross-Border Landed Cost, Import Duty & VAT/GST Calculator", "url": "https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does EU/Japan import VAT apply on top of shipping and import duty?", "acceptedAnswer": {"@type": "Answer", "text": "Under WTO and EU/UK/JP customs rules, the import VAT/JCT tax base equals Customs Value (CIF) plus Import Duty. Calculating VAT only on factory cost understates cash required at the border by 15–30%."}}, {"@type": "Question", "name": "What is the difference between Cash-Out Landed Cost and Ex-VAT Landed Cost?", "acceptedAnswer": {"@type": "Answer", "text": "Cash-Out Landed Cost includes the import VAT you must pay at customs clearance. If your business is VAT-registered and sells locally, you reclaim input VAT on your return, so your true P&L COGS is the Ex-VAT Landed Cost."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">All Calculators</a>
+        <a href="../../about/">Methodology</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../contact/">Tools &amp; Disclosure</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill active" href="./" hreflang="en">EN</a><a class="lang-pill" href="../../jp/tools/landed-cost-vat-duty/" hreflang="ja">JP</a><a class="lang-pill" href="../../de/tools/landed-cost-vat-duty/" hreflang="de">DE</a><a class="lang-pill" href="../../es/tools/landed-cost-vat-duty/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Customs &amp; VAT • EN</span>
+      <h1>Cross-Border Landed Cost, Import Duty &amp; VAT/GST Calculator</h1>
+      <p>Compute exact customs value (CIF vs FOB), import duty, cascading import VAT/JCT/IVA, brokerage fees, reclaimable vs cash-out unit cost, and bank-vs-Wise FX wire savings.</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="landed">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-landed-en">Responsive Display Ad Placement (tool-landed-en) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="2026 Cross-Border Customs Valuation &amp; De Minimis Reference">
+      <h2 class="section-title">2026 Cross-Border Customs Valuation &amp; De Minimis Reference</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>United States (US)</td><td>FOB (Goods Value)</td><td>0% Federal VAT • $800 Section 321 note</td><td>Customs duty assessed on FOB; Section 301/origin rules may exclude $800 exemption.</td></tr>
+            <tr><td>Germany (DE / EU)</td><td>CIF (Goods + Freight + Ins.)</td><td>19% EUSt (Import VAT) • €150 IOSS duty threshold</td><td>Import VAT applies on Goods + Freight + Insurance + Duty; VAT-registered firms reclaim EUSt.</td></tr>
+            <tr><td>Spain (ES / EU)</td><td>CIF (Goods + Freight + Ins.)</td><td>21% IVA • €150 IOSS duty threshold</td><td>Duty exempt under €150 B2C IOSS; 21% IVA still due on full landed tax base.</td></tr>
+            <tr><td>Japan (JP)</td><td>CIF (Goods + Freight + Ins.)</td><td>10% JCT • ¥10,000 customs value exemption</td><td>Personal/small parcels under ¥10,000 customs value (or 60% retail rule) may qualify except excluded goods.</td></tr>
+            <tr><td>United Kingdom (UK)</td><td>CIF (Goods + Freight + Ins.)</td><td>20% VAT • £135 marketplace VAT rule</td><td>Consignments &lt;= £135 incur zero customs duty but 20% VAT collected at point of sale.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Why does EU/Japan import VAT apply on top of shipping and import duty?</h3>
+          <p>Under WTO and EU/UK/JP customs rules, the import VAT/JCT tax base equals Customs Value (CIF) plus Import Duty. Calculating VAT only on factory cost understates cash required at the border by 15–30%.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is the difference between Cash-Out Landed Cost and Ex-VAT Landed Cost?</h3>
+          <p>Cash-Out Landed Cost includes the import VAT you must pay at customs clearance. If your business is VAT-registered and sells locally, you reclaim input VAT on your return, so your true P&amp;L COGS is the Ex-VAT Landed Cost.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="Recommended Seller Automation, Invoice &amp; Data Tools">
+      <h2 class="section-title">Recommended Seller Automation, Invoice &amp; Data Tools</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · UK FTS &amp; World Bank · Pay-Per-Event · JSON / CSV &amp; MCP</div>
+            <h3>Global Gov Tender &amp; Procurement Radar MCP</h3>
+            <p>Monitor live global public procurement tenders and supply contracts from UK Find a Tender (OCDS) and World Bank Notices with clean structured exports.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/global-tender-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Zero-Upload Web Suite · インボイス / §19 UStG · 100% Free · Browser-Only</div>
+            <h3>JP &amp; DE Freelance Tax &amp; Invoice Tools</h3>
+            <p>Zero-upload Japanese Qualified Invoice (Tekikaku) and German Kleinunternehmer / VAT invoice compliance calculators for EU and Japan operators.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://allengoldon.github.io/jp-de-freelance-tools/" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — Offline-ready static calculator suite • Zero server uploads • Verify final customs classifications with a licensed customs broker.</div>
+      <div>
+        <a href="../../about/">Methodology</a> ·
+        <a href="../../privacy/">Privacy</a> ·
+        <a href="../../contact/">Tools &amp; Disclosure</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "en";</script>
+  <script src="../../assets/landed-cost-core.js" defer></script>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>

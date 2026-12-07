@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de Coste en Destino, Aranceles e IVA de Importación | MarginLedger Tools</title>
+  <meta name="description" content="Calcula valor en aduana (CIF/FOB), arancel, 21% IVA España / 19% Alemania / 10% Japón, umbral IOSS €150 y ahorro en cambio de divisas.">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/es/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Coste en Destino, Aranceles e IVA de Importación", "url": "https://allengoldon.github.io/marginledger-tools/es/tools/landed-cost-vat-duty/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Por qué el IVA de importación se calcula sobre el flete y el arancel?", "acceptedAnswer": {"@type": "Answer", "text": "La normativa aduanera de la UE, Reino Unido y Japón exige sumar al valor de la mercancía el flete internacional, seguro y aranceles antes de aplicar el tipo de IVA."}}, {"@type": "Question", "name": "¿Cuánto cuesta pagar a proveedores por transferencia bancaria tradicional?", "acceptedAnswer": {"@type": "Answer", "text": "Los bancos comerciales suelen aplicar un margen cambiario oculto del 3% al 4%. Usar cuentas multidivisa con tipo medio de mercado reduce ese sobrecoste por debajo del 0.5%."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">Calculadoras</a>
+        <a href="../../../about/">Metodología</a>
+        <a href="../../../privacy/">Privacidad</a>
+        <a href="../../../contact/">Herramientas y Aviso</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/landed-cost-vat-duty/" hreflang="en">EN</a><a class="lang-pill" href="../../../jp/tools/landed-cost-vat-duty/" hreflang="ja">JP</a><a class="lang-pill" href="../../../de/tools/landed-cost-vat-duty/" hreflang="de">DE</a><a class="lang-pill active" href="./" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Customs &amp; VAT • ES</span>
+      <h1>Calculadora de Coste en Destino, Aranceles e IVA de Importación</h1>
+      <p>Obtén el desglose exacto de valor CIF/FOB, aranceles, IVA en cascada sobre flete y arancel, gestión aduanera y coste unitario con o sin IVA deducible.</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="landed">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-landed-es">Responsive Display Ad Placement (tool-landed-es) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="Tabla Comparativa de Aduanas y Umbrales De Minimis">
+      <h2 class="section-title">Tabla Comparativa de Aduanas y Umbrales De Minimis</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>España (ES / UE)</td><td>CIF (Producto + Flete + Seguro)</td><td>21% IVA • Umbral arancelario €150</td><td>Exento de arancel &lt;= €150 bajo IOSS, pero el 21% de IVA aplica siempre sobre CIF + arancel.</td></tr>
+            <tr><td>Alemania (DE / UE)</td><td>CIF (Producto + Flete + Seguro)</td><td>19% MwSt • Umbral €150 IOSS</td><td>Empresas registradas en IVA recuperan la cuota de importación en su declaración periódica.</td></tr>
+            <tr><td>Estados Unidos (US)</td><td>FOB (Solo mercancía)</td><td>0% IVA federal • $800 Sección 321</td><td>Aduana estadounidense valora sobre FOB; mercancía sujeta a aranceles adicionales puede quedar excluida.</td></tr>
+            <tr><td>Japón (JP)</td><td>CIF (Producto + Flete + Seguro)</td><td>10% JCT • Exención ¥10,000</td><td>Envíos bajo ¥10,000 de valor aduanero suelen quedar exentos salvo categorías restringidas.</td></tr>
+            <tr><td>Reino Unido (UK)</td><td>CIF (Producto + Flete + Seguro)</td><td>20% VAT • Regla £135</td><td>Envíos &lt;= £135 sin arancel, con cobro de 20% VAT en checkout.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>¿Por qué el IVA de importación se calcula sobre el flete y el arancel?</h3>
+          <p>La normativa aduanera de la UE, Reino Unido y Japón exige sumar al valor de la mercancía el flete internacional, seguro y aranceles antes de aplicar el tipo de IVA.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cuánto cuesta pagar a proveedores por transferencia bancaria tradicional?</h3>
+          <p>Los bancos comerciales suelen aplicar un margen cambiario oculto del 3% al 4%. Usar cuentas multidivisa con tipo medio de mercado reduce ese sobrecoste por debajo del 0.5%.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="Herramientas Recomendadas de Automatización, Facturación y Datos">
+      <h2 class="section-title">Herramientas Recomendadas de Automatización, Facturación y Datos</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · UK FTS &amp; World Bank · Pay-Per-Event · JSON / CSV &amp; MCP</div>
+            <h3>Global Gov Tender &amp; Procurement Radar MCP</h3>
+            <p>Monitor live global public procurement tenders and supply contracts from UK Find a Tender (OCDS) and World Bank Notices with clean structured exports.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/global-tender-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Zero-Upload Web Suite · インボイス / §19 UStG · 100% Free · Browser-Only</div>
+            <h3>JP &amp; DE Freelance Tax &amp; Invoice Tools</h3>
+            <p>Zero-upload Japanese Qualified Invoice (Tekikaku) and German Kleinunternehmer / VAT invoice compliance calculators for EU and Japan operators.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://allengoldon.github.io/jp-de-freelance-tools/" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — Ejecución 100% en navegador sin subir archivos • Confirma la partida arancelaria HS definitiva con tu agente de aduanas.</div>
+      <div>
+        <a href="../../../about/">Metodología</a> ·
+        <a href="../../../privacy/">Privacidad</a> ·
+        <a href="../../../contact/">Herramientas y Aviso</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "es";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

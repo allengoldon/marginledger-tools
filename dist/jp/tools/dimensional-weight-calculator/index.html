@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>容積重量（ディメンショナルウェイト）・CBM・梱包サイズ最適化計算機 | MarginLedger Tools</title>
+  <meta name="description" content="DHL/FedEx/UPS（÷5000）や航空貨物（÷6000）、Amazon FBA向けの容積重量・請求重量・CBM・20ft/40ftコンテナ積載数と1cm削減時の運賃節約額を計算。">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/jp/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "容積重量（ディメンショナルウェイト）・CBM・梱包サイズ最適化計算機", "url": "https://allengoldon.github.io/marginledger-tools/jp/tools/dimensional-weight-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "実重量が軽いのに国際送料が高いのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "クーリエ各社は「実重量」と「容積重量（縦×横×高さ÷5000）」のうち重い方を請求重量とします。緩衝材や空きスペースを減らすだけで送料を大幅に圧縮できます。"}}, {"@type": "Question", "name": "各辺を1cm詰めるだけで本当に送料は下がりますか？", "acceptedAnswer": {"@type": "Answer", "text": "体積は3辺の積で増減するため、40×30×30cmの箱を各辺1cm縮めるだけで容積が約9%減少します。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">計算機一覧</a>
+        <a href="../../../about/">計算ロジック</a>
+        <a href="../../../privacy/">プライバシー</a>
+        <a href="../../../contact/">関連ツール・開示</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/dimensional-weight-calculator/" hreflang="en">EN</a><a class="lang-pill active" href="./" hreflang="ja">JP</a><a class="lang-pill" href="../../../de/tools/dimensional-weight-calculator/" hreflang="de">DE</a><a class="lang-pill" href="../../../es/tools/dimensional-weight-calculator/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Freight &amp; CBM • JP</span>
+      <h1>容積重量（ディメンショナルウェイト）・CBM・梱包サイズ最適化計算機</h1>
+      <p>軽量でかさばる商品の国際送料が跳ね上がる原因となる「容積重量（Volumetric Weight）」を即座に判定。梱包を各辺1cm小さくした場合のコスト削減額も自動試算します。</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="dimweight">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-dimweight-jp">Responsive Display Ad Placement (tool-dimweight-jp) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="主要キャリア別 容積重量除数（Divisor）一覧">
+      <h2 class="section-title">主要キャリア別 容積重量除数（Divisor）一覧</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>DHL / FedEx / UPS 国際宅配</td><td>5,000 (cm³ / kg)</td><td>139 (in³ / lb)</td><td>実重量と容積重量の重い方が請求重量（切り上げ単位はキャリア規定）。</td></tr>
+            <tr><td>IATA 航空混載貨物 (フォワーダー)</td><td>6,000 (cm³ / kg)</td><td>166 (in³ / lb)</td><td>1 CBM = 約166.67 kg 換算の航空貨物標準レート。</td></tr>
+            <tr><td>Amazon FBA 米国標準</td><td>インチ基準</td><td>139 (in³ / lb)</td><td>米国FBAの大型・標準サイズ判定で実重量を上回る場合に適用。</td></tr>
+            <tr><td>海上LCL混載</td><td>1 CBM = 1,000 kg</td><td>35.315 ft³ = 1 CBM</td><td>容積（M3）または重量（トン）の大きい方で課金（W/M方式）。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>実重量が軽いのに国際送料が高いのはなぜですか？</h3>
+          <p>クーリエ各社は「実重量」と「容積重量（縦×横×高さ÷5000）」のうち重い方を請求重量とします。緩衝材や空きスペースを減らすだけで送料を大幅に圧縮できます。</p>
+        </div>
+        <div class="faq-item">
+          <h3>各辺を1cm詰めるだけで本当に送料は下がりますか？</h3>
+          <p>体積は3辺の積で増減するため、40×30×30cmの箱を各辺1cm縮めるだけで容積が約9%減少します。</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="越境EC向け 実務自動化・インボイス・データ連携ツール">
+      <h2 class="section-title">越境EC向け 実務自動化・インボイス・データ連携ツール</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · E-Commerce Ops Guardrails · 8 Production Automation Blueprints</div>
+            <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
+            <p>Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · UK FTS &amp; World Bank · Pay-Per-Event · JSON / CSV &amp; MCP</div>
+            <h3>Global Gov Tender &amp; Procurement Radar MCP</h3>
+            <p>Monitor live global public procurement tenders and supply contracts from UK Find a Tender (OCDS) and World Bank Notices with clean structured exports.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/global-tender-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — ブラウザ内メモリ完結・サーバー送信ゼロ • 正式なHSコードと通関税率は通関業者にご確認ください。</div>
+      <div>
+        <a href="../../../about/">計算ロジック</a> ·
+        <a href="../../../privacy/">プライバシー</a> ·
+        <a href="../../../contact/">関連ツール・開示</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "jp";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

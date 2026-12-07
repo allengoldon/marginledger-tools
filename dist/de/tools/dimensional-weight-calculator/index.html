@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volumengewicht (Dimensional Weight), CBM &amp; Karton-Optimierer | MarginLedger Tools</title>
+  <meta name="description" content="Berechnen Sie das Volumengewicht für DHL, FedEx, UPS (L×B×H/5000), Luftfracht (/6000), Amazon FBA, CBM-Containerkapazität und Einsparungen bei 1 cm kleinerem Karton.">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/de/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/dimensional-weight-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Volumengewicht (Dimensional Weight), CBM & Karton-Optimierer", "url": "https://allengoldon.github.io/marginledger-tools/de/tools/dimensional-weight-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "de", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wann greift das Volumengewicht beim Versand?", "acceptedAnswer": {"@type": "Answer", "text": "Immer dann, wenn (Länge × Breite × Höhe) ÷ Divisor größer ist als das tatsächliche Bruttogewicht auf der Waage."}}, {"@type": "Question", "name": "Wie stark wirkt sich 1 cm weniger Kartonhöhe aus?", "acceptedAnswer": {"@type": "Answer", "text": "Da sich die Maße multiplizieren, spart bereits 1 cm pro Seite bei mittelgroßen Versandkartons oft 7–12% abrechnungsrelevantes Volumengewicht."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">Alle Rechner</a>
+        <a href="../../../about/">Methodik</a>
+        <a href="../../../privacy/">Datenschutz</a>
+        <a href="../../../contact/">Tools &amp; Hinweis</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/dimensional-weight-calculator/" hreflang="en">EN</a><a class="lang-pill" href="../../../jp/tools/dimensional-weight-calculator/" hreflang="ja">JP</a><a class="lang-pill active" href="./" hreflang="de">DE</a><a class="lang-pill" href="../../../es/tools/dimensional-weight-calculator/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Freight &amp; CBM • DE</span>
+      <h1>Volumengewicht (Dimensional Weight), CBM &amp; Karton-Optimierer</h1>
+      <p>Vermeiden Sie teure Volumengewicht-Zuschläge im Luftfracht- und Expressversand. Vergleichen Sie Ist-Gewicht mit Abrechnungsgewicht und simulieren Sie sofort die Ersparnis durch 1 cm kompaktere Verpackung.</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="dimweight">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-dimweight-de">Responsive Display Ad Placement (tool-dimweight-de) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="Gängige Volumengewicht-Divisoren nach Versandart">
+      <h2 class="section-title">Gängige Volumengewicht-Divisoren nach Versandart</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>DHL Express / FedEx / UPS</td><td>5.000 (cm³ / kg)</td><td>139 (in³ / lb)</td><td>Standard-Kurierdivisor; abgerechnet wird der höhere Wert aus Ist- und Volumengewicht.</td></tr>
+            <tr><td>IATA Luftfracht (Spedition)</td><td>6.000 (cm³ / kg)</td><td>166 (in³ / lb)</td><td>Klassische Luftfracht-Parität (1 CBM = 166,67 kg).</td></tr>
+            <tr><td>Amazon FBA US</td><td>Zoll-System</td><td>139 (in³ / lb)</td><td>Relevant für US-FBA-Größenklassen und Gebührenstufen.</td></tr>
+            <tr><td>Seefracht LCL</td><td>1 CBM = 1.000 kg</td><td>35,315 ft³ = 1 CBM</td><td>Abrechnung nach W/M (Weight or Measurement, mind. 1 CBM).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Wann greift das Volumengewicht beim Versand?</h3>
+          <p>Immer dann, wenn (Länge × Breite × Höhe) ÷ Divisor größer ist als das tatsächliche Bruttogewicht auf der Waage.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Wie stark wirkt sich 1 cm weniger Kartonhöhe aus?</h3>
+          <p>Da sich die Maße multiplizieren, spart bereits 1 cm pro Seite bei mittelgroßen Versandkartons oft 7–12% abrechnungsrelevantes Volumengewicht.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="Empfohlene Automatisierungs-, Rechnungs- &amp; Daten-Tools">
+      <h2 class="section-title">Empfohlene Automatisierungs-, Rechnungs- &amp; Daten-Tools</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · E-Commerce Ops Guardrails · 8 Production Automation Blueprints</div>
+            <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
+            <p>Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · UK FTS &amp; World Bank · Pay-Per-Event · JSON / CSV &amp; MCP</div>
+            <h3>Global Gov Tender &amp; Procurement Radar MCP</h3>
+            <p>Monitor live global public procurement tenders and supply contracts from UK Find a Tender (OCDS) and World Bank Notices with clean structured exports.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/global-tender-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — 100% clientseitige Berechnung ohne Server-Upload • Verbindliche Zolltarifnummern bitte beim Zollamt oder Zollagenten prüfen.</div>
+      <div>
+        <a href="../../../about/">Methodik</a> ·
+        <a href="../../../privacy/">Datenschutz</a> ·
+        <a href="../../../contact/">Tools &amp; Hinweis</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "de";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

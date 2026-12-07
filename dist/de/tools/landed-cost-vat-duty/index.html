@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cross-Border Landed Cost, Zoll &amp; Einfuhrumsatzsteuer (EUSt) Rechner | MarginLedger Tools</title>
+  <meta name="description" content="Berechnen Sie Zollwert (CIF/FOB), Zollabgaben, 19% deutsche Einfuhrumsatzsteuer, €150 IOSS-Grenze und FX-Ersparnis direkt im Browser.">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/de/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cross-Border Landed Cost, Zoll & Einfuhrumsatzsteuer (EUSt) Rechner", "url": "https://allengoldon.github.io/marginledger-tools/de/tools/landed-cost-vat-duty/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "de", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum wird die 19% EUSt auch auf Fracht und Zoll berechnet?", "acceptedAnswer": {"@type": "Answer", "text": "Nach EU-Zollrecht (§ 11 UStG) gehören Beförderungskosten bis zum ersten inländischen Bestimmungsort sowie der Zollbetrag zur Bemessungsgrundlage der Einfuhrumsatzsteuer."}}, {"@type": "Question", "name": "Welchen Wert nutze ich für die Amazon-FBA-Margenkalkulation?", "acceptedAnswer": {"@type": "Answer", "text": "Vorsteuerabzugsberechtigte Unternehmen rechnen in der GuV mit den Landed Costs exklusive EUSt (Ex-VAT), planen für die Liquidität aber den Cash-Out-Wert inklusive EUSt ein."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">Alle Rechner</a>
+        <a href="../../../about/">Methodik</a>
+        <a href="../../../privacy/">Datenschutz</a>
+        <a href="../../../contact/">Tools &amp; Hinweis</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/landed-cost-vat-duty/" hreflang="en">EN</a><a class="lang-pill" href="../../../jp/tools/landed-cost-vat-duty/" hreflang="ja">JP</a><a class="lang-pill active" href="./" hreflang="de">DE</a><a class="lang-pill" href="../../../es/tools/landed-cost-vat-duty/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Customs &amp; VAT • DE</span>
+      <h1>Cross-Border Landed Cost, Zoll &amp; Einfuhrumsatzsteuer (EUSt) Rechner</h1>
+      <p>Ermitteln Sie den exakten Zollwert, Drittlandszoll, die Kaskaden-EUSt (19% in DE / 21% in ES), Abfertigungsgebühren sowie die echte Stückkostenbasis vor und nach Vorsteuerabzug.</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="landed">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-landed-de">Responsive Display Ad Placement (tool-landed-de) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="Zollwert- &amp; Freigrenzen-Übersicht (DE / EU / US / JP / UK)">
+      <h2 class="section-title">Zollwert- &amp; Freigrenzen-Übersicht (DE / EU / US / JP / UK)</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>Deutschland (DE)</td><td>CIF (Warenwert + Fracht + Vers.)</td><td>19% EUSt • €150 Zollfreigrenze (IOSS)</td><td>Unter €150 Sachwert zollfrei, 19% EUSt fällt ab dem ersten Euro an; vorsteuerabzugsberechtigt.</td></tr>
+            <tr><td>Spanien (ES)</td><td>CIF (Warenwert + Fracht + Vers.)</td><td>21% IVA • €150 IOSS-Grenze</td><td>Bemessungsgrundlage für 21% IVA ist CIF-Wert zzgl. erhobenem Zoll.</td></tr>
+            <tr><td>USA (US)</td><td>FOB (Nur Warenwert)</td><td>0% Bundes-MwSt • $800 De Minimis</td><td>Zollbemessung auf FOB; Section-301-Sonderzölle können Ausnahmen einschränken.</td></tr>
+            <tr><td>Japan (JP)</td><td>CIF (Warenwert + Fracht + Vers.)</td><td>10% JCT • ¥10.000 Freigrenze</td><td>Bei Sendungen unter ¥10.000 Zollwert häufig zoll- und steuerfrei (Ausnahmen bei Textilien/Leder).</td></tr>
+            <tr><td>Großbritannien (UK)</td><td>CIF (Warenwert + Fracht + Vers.)</td><td>20% VAT • £135 Marktplatzregel</td><td>Bis £135 zollfrei, jedoch 20% UK VAT direkt am Point of Sale.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Warum wird die 19% EUSt auch auf Fracht und Zoll berechnet?</h3>
+          <p>Nach EU-Zollrecht (§ 11 UStG) gehören Beförderungskosten bis zum ersten inländischen Bestimmungsort sowie der Zollbetrag zur Bemessungsgrundlage der Einfuhrumsatzsteuer.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Welchen Wert nutze ich für die Amazon-FBA-Margenkalkulation?</h3>
+          <p>Vorsteuerabzugsberechtigte Unternehmen rechnen in der GuV mit den Landed Costs exklusive EUSt (Ex-VAT), planen für die Liquidität aber den Cash-Out-Wert inklusive EUSt ein.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="Empfohlene Automatisierungs-, Rechnungs- &amp; Daten-Tools">
+      <h2 class="section-title">Empfohlene Automatisierungs-, Rechnungs- &amp; Daten-Tools</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · UK FTS &amp; World Bank · Pay-Per-Event · JSON / CSV &amp; MCP</div>
+            <h3>Global Gov Tender &amp; Procurement Radar MCP</h3>
+            <p>Monitor live global public procurement tenders and supply contracts from UK Find a Tender (OCDS) and World Bank Notices with clean structured exports.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/global-tender-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Zero-Upload Web Suite · インボイス / §19 UStG · 100% Free · Browser-Only</div>
+            <h3>JP &amp; DE Freelance Tax &amp; Invoice Tools</h3>
+            <p>Zero-upload Japanese Qualified Invoice (Tekikaku) and German Kleinunternehmer / VAT invoice compliance calculators for EU and Japan operators.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://allengoldon.github.io/jp-de-freelance-tools/" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — 100% clientseitige Berechnung ohne Server-Upload • Verbindliche Zolltarifnummern bitte beim Zollamt oder Zollagenten prüfen.</div>
+      <div>
+        <a href="../../../about/">Methodik</a> ·
+        <a href="../../../privacy/">Datenschutz</a> ·
+        <a href="../../../contact/">Tools &amp; Hinweis</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "de";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

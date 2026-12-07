@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de Margen Neto Amazon FBA / Shopify, ROAS de Equilibrio y PVP Objetivo | MarginLedger Tools</title>
+  <meta name="description" content="Calcula ingresos netos sin IVA (21% ES / 19% DE), comisiones sobre PVP bruto, logística FBA, devoluciones, ROAS de equilibrio y precio óptimo para tu margen objetivo.">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/es/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/marketplace-margin-roas/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Margen Neto Amazon FBA / Shopify, ROAS de Equilibrio y PVP Objetivo", "url": "https://allengoldon.github.io/marginledger-tools/es/tools/marketplace-margin-roas/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es el ROAS de equilibrio (Break-Even ROAS)?", "acceptedAnswer": {"@type": "Answer", "text": "Es el retorno publicitario mínimo para no perder dinero: PVP Bruto ÷ Beneficio antes de anuncios. Si vendes a €40 y te quedan €10 antes de ads, necesitas al menos 4.00x ROAS."}}, {"@type": "Question", "name": "¿Cómo calcula el sistema el PVP recomendado para un margen objetivo?", "acceptedAnswer": {"@type": "Answer", "text": "Resuelve una ecuación exacta que incluye el descuento del IVA sobre la base neta y el porcentaje de comisión del canal sobre el precio bruto."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">Calculadoras</a>
+        <a href="../../../about/">Metodología</a>
+        <a href="../../../privacy/">Privacidad</a>
+        <a href="../../../contact/">Herramientas y Aviso</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/marketplace-margin-roas/" hreflang="en">EN</a><a class="lang-pill" href="../../../jp/tools/marketplace-margin-roas/" hreflang="ja">JP</a><a class="lang-pill" href="../../../de/tools/marketplace-margin-roas/" hreflang="de">DE</a><a class="lang-pill active" href="./" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">FBA &amp; ROAS • ES</span>
+      <h1>Calculadora de Margen Neto Amazon FBA / Shopify, ROAS de Equilibrio y PVP Objetivo</h1>
+      <p>Evita sobreestimar márgenes al vender con IVA incluido. Extrae el IVA del PVP automáticamente, aplica la comisión del marketplace sobre el precio bruto y calcula tu ROAS de equilibrio, CPA máximo y PVP objetivo exacto.</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="margin">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-margin-es">Responsive Display Ad Placement (tool-margin-es) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="Estructura de Comisiones y Cálculo Neto Sin IVA">
+      <h2 class="section-title">Estructura de Comisiones y Cálculo Neto Sin IVA</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>Amazon FBA UE / ES</td><td>8%–15% sobre PVP Bruto</td><td>Tarifa logística FBA + almacén</td><td>Amazon aplica su comisión porcentual sobre el precio total con IVA incluido.</td></tr>
+            <tr><td>Shopify DTC</td><td>2.4%–2.9% + €0.25–€0.30</td><td>3PL + Coste de Adquisición (CPA)</td><td>Mayor margen bruto antes de publicidad; clave vigilar el ROAS real.</td></tr>
+            <tr><td>Etsy Marketplace</td><td>6.5% Venta + Pago</td><td>Listado + 12–15% Offsite Ads</td><td>El coste de anuncios externos impacta fuertemente la rentabilidad neta.</td></tr>
+            <tr><td>Extracción exacta de IVA</td><td>Base = PVP ÷ (1 + IVA)</td><td>Ej: €29.99 ÷ 1.21 = €24.79</td><td>Dividir por 1.21 es la única forma exacta de obtener la base imponible neta.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>¿Qué es el ROAS de equilibrio (Break-Even ROAS)?</h3>
+          <p>Es el retorno publicitario mínimo para no perder dinero: PVP Bruto ÷ Beneficio antes de anuncios. Si vendes a €40 y te quedan €10 antes de ads, necesitas al menos 4.00x ROAS.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cómo calcula el sistema el PVP recomendado para un margen objetivo?</h3>
+          <p>Resuelve una ecuación exacta que incluye el descuento del IVA sobre la base neta y el porcentaje de comisión del canal sobre el precio bruto.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="Herramientas Recomendadas de Automatización, Facturación y Datos">
+      <h2 class="section-title">Herramientas Recomendadas de Automatización, Facturación y Datos</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · E-Commerce Ops Guardrails · 8 Production Automation Blueprints</div>
+            <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
+            <p>Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · SEC EDGAR API · Pay-Per-Event · B2B Lead Intel</div>
+            <h3>US Startup Funding (Form D) &amp; 8-K Radar MCP</h3>
+            <p>Track newly filed US startup fundings (SEC Form D) and 8-K corporate triggers via official SEC EDGAR APIs for B2B wholesale prospecting and market signals.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/us-startup-funding-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Zero-Upload Web Suite · インボイス / §19 UStG · 100% Free · Browser-Only</div>
+            <h3>JP &amp; DE Freelance Tax &amp; Invoice Tools</h3>
+            <p>Zero-upload Japanese Qualified Invoice (Tekikaku) and German Kleinunternehmer / VAT invoice compliance calculators for EU and Japan operators.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://allengoldon.github.io/jp-de-freelance-tools/" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — Ejecución 100% en navegador sin subir archivos • Confirma la partida arancelaria HS definitiva con tu agente de aduanas.</div>
+      <div>
+        <a href="../../../about/">Metodología</a> ·
+        <a href="../../../privacy/">Privacidad</a> ·
+        <a href="../../../contact/">Herramientas y Aviso</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "es";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

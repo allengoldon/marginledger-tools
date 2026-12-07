@@ -1,0 +1,52 @@
+{
+  "brand": "MarginLedger Tools",
+  "generated_at": "2026-12-07T12:39:48.422498+00:00",
+  "page_count": 24,
+  "sitemap_url_count": 23,
+  "languages": [
+    "en",
+    "jp",
+    "de",
+    "es"
+  ],
+  "suites": [
+    "landed-cost-vat-duty",
+    "dimensional-weight-calculator",
+    "marketplace-margin-roas",
+    "multi-currency-sku-matrix"
+  ],
+  "files_sha256": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "404.html": "ea712872ee981bf4de3b34bea1e2d427b04db9d78b1ec9ade590cb74d5a251d1",
+    "_headers": "91a4187668f74aa6b782ef66772f370d76f51da933bf6945da9095df90e811ae",
+    "about/index.html": "f23e963fed5e33768a813ea5c1cc4c9376b7a784a45926151780644d2437f191",
+    "assets/app.js": "3c3e1f4d2e0c14c34f711d7adc8d6154d65ab4fff70a556476f8459d44b47a65",
+    "assets/landed-cost-core.js": "fb044085040171739aeb4d7951def52a13ecc2c9fe97e7859ed2d5add6c59f7c",
+    "assets/styles.css": "d6d4cd2863514b34377ecab6acafd8620477e128fee7295885db58ef2c7aee0e",
+    "contact/index.html": "d4a735fabeb7dbadb0370d961edf3cdd5a3af98b5499194c5816bf144e3e4e99",
+    "de/index.html": "970ee68135a1627359321fae201c06d142068e8bcedd4a5ac17e13139fbd3281",
+    "de/tools/dimensional-weight-calculator/index.html": "5c1c04f7b832721b0b06ea0f335edef1543406b673413b27a51ccd3921bca6a1",
+    "de/tools/landed-cost-vat-duty/index.html": "f76d2c9b31a61adc5a1ffa7550f51f486906761379ee1d68d39f28526f2465a9",
+    "de/tools/marketplace-margin-roas/index.html": "7d61192168b98e841e4393c45762475d4e35dcb6cbcbbdfeecc22c01b0de08dc",
+    "de/tools/multi-currency-sku-matrix/index.html": "0dd77de8000d96cda3c3d1ca2c8b79366061da8b6b8e2ad65347538a138a610e",
+    "es/index.html": "4ea2ddd6a1a5ea6cfb9ba96390a9eb717751abdd8e6763e7a35a87c4168e02ac",
+    "es/tools/dimensional-weight-calculator/index.html": "dbbbcd05755d4e48178ac5872bdc9dafbb2f71de77cdb0f20a60e9af94d277d0",
+    "es/tools/landed-cost-vat-duty/index.html": "5b8f3ba5f987574dd4b4fff7a3eef1114575f605d0b8685225f7d8c6ac4ca4b2",
+    "es/tools/marketplace-margin-roas/index.html": "929dbdac2d8b0283f4835450becc04db0774d971248fe7a53f808f05ec789a12",
+    "es/tools/multi-currency-sku-matrix/index.html": "3ed657e8a4b15c812486d92e362c8cc6b226eabf7d85e641effb7687911b8916",
+    "index.html": "a25c1c251e8377124fb0d46e729bf3258774e952e4bb9a9db56733d96c392b36",
+    "jp/index.html": "7996b85d98366abaa17925b9531b35dc5e6e92ae0f9b20c8ed17a4063b4729d9",
+    "jp/tools/dimensional-weight-calculator/index.html": "cc06ebfe676e0effd1ff191f4ac436acc56e097e156f66f0ec125a3ed22ae5a2",
+    "jp/tools/landed-cost-vat-duty/index.html": "3b89b5a520ba5a7a95dd665c8090e88fd52cc1bc3a7cdd5c782ed20315f7d96a",
+    "jp/tools/marketplace-margin-roas/index.html": "9015ae1fc3e8f20209e49a3e24fe3494e957156ed8e1624765b0061e5a18b61e",
+    "jp/tools/multi-currency-sku-matrix/index.html": "bce82a66f1117945852cf9175203a9c3964be44ca523a4355fec09fcfee2d9a1",
+    "manifest.webmanifest": "07c30b6196e3139502d0ec8a5329483df45d61acbef54dcc077ba88eb30867cc",
+    "privacy/index.html": "a9efe4aa15f2eef8381d715c4062c4153a394138c2938ed261368573f38d8481",
+    "robots.txt": "80bb232d814cfae756d3f28f85b7345db212b2c116deb4baf3172b6302eafac6",
+    "sitemap.xml": "f0d258b5c36f4aa19dee6f49123355eed7a2880124da69c1bf16dfaa7c375942",
+    "tools/dimensional-weight-calculator/index.html": "8d977d23d3950bc7d87d1fb9a87942f7dbbf39d5b4d22c3bb8aa64a2de264463",
+    "tools/landed-cost-vat-duty/index.html": "1a90652abb8f096c08c4ed9b9bf82242b26c48e3ba1bbe928625e8911875a5cd",
+    "tools/marketplace-margin-roas/index.html": "650bd3189bf771f39c24a4199ba4a4dcf0554915ad2222ec5a44009ba5d2da34",
+    "tools/multi-currency-sku-matrix/index.html": "4dffff35e2c91b8aaa06b2db66100cbaa1056a86a603445ece51d1707c18a41d"
+  }
+}

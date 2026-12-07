@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matriz Multi-Divisa de Márgenes por SKU y Exportador CSV | MarginLedger Tools</title>
+  <meta name="description" content="Compara costes en destino, margen neto %, ROAS de equilibrio y ahorro FX entre SKUs de EE. UU., España, Alemania y Japón con exportación CSV compatible con Excel.">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/es/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/multi-currency-sku-matrix/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/multi-currency-sku-matrix/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Matriz Multi-Divisa de Márgenes por SKU y Exportador CSV", "url": "https://allengoldon.github.io/marginledger-tools/es/tools/multi-currency-sku-matrix/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Se guardan mis costes de proveedor en algún servidor?", "acceptedAnswer": {"@type": "Answer", "text": "Nunca. Todo el procesamiento ocurre en la memoria de tu navegador sin peticiones de red externas."}}, {"@type": "Question", "name": "¿Puedo mezclar SKUs con IVA incluido y sin IVA en la tabla?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Cada fila permite configurar de forma independiente el país, moneda, arancel, IVA y si el PVP incluye impuestos."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">Calculadoras</a>
+        <a href="../../../about/">Metodología</a>
+        <a href="../../../privacy/">Privacidad</a>
+        <a href="../../../contact/">Herramientas y Aviso</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/multi-currency-sku-matrix/" hreflang="en">EN</a><a class="lang-pill" href="../../../jp/tools/multi-currency-sku-matrix/" hreflang="ja">JP</a><a class="lang-pill" href="../../../de/tools/multi-currency-sku-matrix/" hreflang="de">DE</a><a class="lang-pill active" href="./" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Batch &amp; CSV • ES</span>
+      <h1>Matriz Multi-Divisa de Márgenes por SKU y Exportador CSV</h1>
+      <p>Evalúa todo tu catálogo internacional en USD, EUR, JPY y GBP en una sola tabla. Edita cada SKU al instante y exporta un archivo CSV con codificación UTF-8 BOM listo para Excel.</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="panel" data-suite="matrix">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-matrix-es">Responsive Display Ad Placement (tool-matrix-es) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="Indicadores de Salud Financiera en Catálogo Cross-Border">
+      <h2 class="section-title">Indicadores de Salud Financiera en Catálogo Cross-Border</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>Margen Neto Saludable</td><td>18% – 30%</td><td>Tras aranceles, FBA, devoluciones y ads</td><td>Por debajo del 12% cualquier subida de flete o CPC elimina el beneficio.</td></tr>
+            <tr><td>ROI Mínimo sobre Stock</td><td>&gt;= 80% – 120%</td><td>Beneficio Neto ÷ Coste en Destino</td><td>Necesario para financiar ciclos de tránsito marítimo de 45–75 días.</td></tr>
+            <tr><td>Ahorro en Tipo de Cambio</td><td>0.45% vs 3.5%</td><td>Cuenta multidivisa vs banca tradicional</td><td>El ahorro cambiario al pagar a proveedores va íntegro al beneficio neto.</td></tr>
+            <tr><td>Exportación CSV Segura</td><td>UTF-8 BOM</td><td>RFC-4180 + protección de fórmulas</td><td>Compatible con configuraciones regionales de Excel en ES, DE, JP y EN.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>¿Se guardan mis costes de proveedor en algún servidor?</h3>
+          <p>Nunca. Todo el procesamiento ocurre en la memoria de tu navegador sin peticiones de red externas.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Puedo mezclar SKUs con IVA incluido y sin IVA en la tabla?</h3>
+          <p>Sí. Cada fila permite configurar de forma independiente el país, moneda, arancel, IVA y si el PVP incluye impuestos.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="Herramientas Recomendadas de Automatización, Facturación y Datos">
+      <h2 class="section-title">Herramientas Recomendadas de Automatización, Facturación y Datos</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · E-Commerce Ops Guardrails · 8 Production Automation Blueprints</div>
+            <h3>OpsGuard Automation Pack (n8n &amp; Make)</h3>
+            <p>Stop silent payout fee drift, alert storms, and runaway API costs with import-ready n8n and Make.com operational guardrail workflows.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · SEC EDGAR API · Pay-Per-Event · B2B Lead Intel</div>
+            <h3>US Startup Funding (Form D) &amp; 8-K Radar MCP</h3>
+            <p>Track newly filed US startup fundings (SEC Form D) and 8-K corporate triggers via official SEC EDGAR APIs for B2B wholesale prospecting and market signals.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/us-startup-funding-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — Ejecución 100% en navegador sin subir archivos • Confirma la partida arancelaria HS definitiva con tu agente de aduanas.</div>
+      <div>
+        <a href="../../../about/">Metodología</a> ·
+        <a href="../../../privacy/">Privacidad</a> ·
+        <a href="../../../contact/">Herramientas y Aviso</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "es";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

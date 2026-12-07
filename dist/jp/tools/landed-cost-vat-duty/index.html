@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>越境EC 輸入総原価（Landed Cost）・関税・輸入消費税シミュレーター | MarginLedger Tools</title>
+  <meta name="description" content="日本（消費税10%・1万円免税ルール）・米国（FOB/$800）・ドイツ（19% EUSt）・スペイン（21% IVA）・英国の輸入関税と総原価をブラウザ上で精密計算。">
+  <link rel="canonical" href="https://allengoldon.github.io/marginledger-tools/jp/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="en" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="ja" href="https://allengoldon.github.io/marginledger-tools/jp/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="de" href="https://allengoldon.github.io/marginledger-tools/de/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="es" href="https://allengoldon.github.io/marginledger-tools/es/tools/landed-cost-vat-duty/">
+  <link rel="alternate" hreflang="x-default" href="https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/">
+  <link rel="manifest" href="../../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "越境EC 輸入総原価（Landed Cost）・関税・輸入消費税シミュレーター", "url": "https://allengoldon.github.io/marginledger-tools/jp/tools/landed-cost-vat-duty/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (Web Browser)", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "なぜ輸入消費税やVATは「商品代金＋運賃＋関税」にかかるのですか？", "acceptedAnswer": {"@type": "Answer", "text": "日本およびEU/UKの関税法上、輸入消費税・VATの課税標準は「CIF価格＋関税額」と定められているためです。商品原価だけで概算すると通関時の資金繰りが大きく狂います。"}}, {"@type": "Question", "name": "「仕入VAT控除前（Cash-Out）」と「控除後（Ex-VAT）」はどう使い分けますか？", "acceptedAnswer": {"@type": "Answer", "text": "通関時に実際に支払うキャッシュは控除前コストです。課税事業者として売上消費税・VATから控除できる場合は、控除後コストを利益率計算の原価として使います。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../"><span class="brand-dot"></span><span>MarginLedger Tools</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../">計算機一覧</a>
+        <a href="../../../about/">計算ロジック</a>
+        <a href="../../../privacy/">プライバシー</a>
+        <a href="../../../contact/">関連ツール・開示</a>
+      </nav>
+      <div class="lang-switcher" aria-label="Language">
+        <a class="lang-pill" href="../../../tools/landed-cost-vat-duty/" hreflang="en">EN</a><a class="lang-pill active" href="./" hreflang="ja">JP</a><a class="lang-pill" href="../../../de/tools/landed-cost-vat-duty/" hreflang="de">DE</a><a class="lang-pill" href="../../../es/tools/landed-cost-vat-duty/" hreflang="es">ES</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="hero-kicker">Customs &amp; VAT • JP</span>
+      <h1>越境EC 輸入総原価（Landed Cost）・関税・輸入消費税シミュレーター</h1>
+      <p>CIF（運賃・保険込）とFOB（米国基準）の違い、関税後の輸入消費税・VAT課税、通関手数料、さらに銀行送金スプレッド（3.5%）と低手数料FX（0.45%）の差額まで即時に算出します。</p>
+    </div>
+  </section>
+  <main class="container">
+    <div class="privacy-bar">100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.</div>
+    <div id="tool-app" class="tool-workspace" data-suite="landed">
+      <noscript>Please enable JavaScript to run the client-side calculator.</noscript>
+    </div>
+    <div class="ad-slot" data-ad-slot="tool-landed-jp">Responsive Display Ad Placement (tool-landed-jp) — Zero Third-Party Scripts Loaded Until Activated</div>
+    <section aria-label="主要国・地域の課税標準と少額免税（De Minimis）基準">
+      <h2 class="section-title">主要国・地域の課税標準と少額免税（De Minimis）基準</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>日本 (JP)</td><td>CIF（商品＋国際運賃＋保険）</td><td>輸入消費税 10% • 課税価格1万円以下免税</td><td>課税価格が1万円以下の場合、原則関税・消費税免除（革製品・ニット等一部除外品目あり）。</td></tr>
+            <tr><td>米国 (US)</td><td>FOB（商品代金のみ）</td><td>連邦VAT 0% • $800 セクション321</td><td>関税はFOB価格ベース。ただし原産地や追加関税対象品目は$800免税対象外となる場合があります。</td></tr>
+            <tr><td>ドイツ (DE / EU)</td><td>CIF（商品＋運賃＋保険）</td><td>輸入VAT 19% • €150 IOSS免税枠</td><td>€150以下は関税免除でも19%の輸入VATは課税。VAT登録事業者は仕入税額控除が可能。</td></tr>
+            <tr><td>スペイン (ES / EU)</td><td>CIF（商品＋運賃＋保険）</td><td>輸入IVA 21% • €150 IOSS免税枠</td><td>商品＋運賃＋関税の合計額に対して21%のIVAが課されます。</td></tr>
+            <tr><td>英国 (UK)</td><td>CIF（商品＋運賃＋保険）</td><td>VAT 20% • £135 ルール</td><td>£135以下は関税ゼロですが、販売時点でのVAT 20%徴収義務が発生します。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>なぜ輸入消費税やVATは「商品代金＋運賃＋関税」にかかるのですか？</h3>
+          <p>日本およびEU/UKの関税法上、輸入消費税・VATの課税標準は「CIF価格＋関税額」と定められているためです。商品原価だけで概算すると通関時の資金繰りが大きく狂います。</p>
+        </div>
+        <div class="faq-item">
+          <h3>「仕入VAT控除前（Cash-Out）」と「控除後（Ex-VAT）」はどう使い分けますか？</h3>
+          <p>通関時に実際に支払うキャッシュは控除前コストです。課税事業者として売上消費税・VATから控除できる場合は、控除後コストを利益率計算の原価として使います。</p>
+        </div>
+      </div>
+    </section>
+    <section aria-label="越境EC向け 実務自動化・インボイス・データ連携ツール">
+      <h2 class="section-title">越境EC向け 実務自動化・インボイス・データ連携ツール</h2>
+      <div class="affiliate-grid">
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Gumroad · 100% Offline Financial Auditor · One-Time Pro License · Zero Uploads</div>
+            <h3>Local CSV &amp; Invoice Instant Auditor Pro</h3>
+            <p>Audit supplier invoices, Shopify/Stripe payouts, and bank statement CSVs in 3 seconds locally without uploading sensitive pricing data to any cloud server.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Apify Actor · UK FTS &amp; World Bank · Pay-Per-Event · JSON / CSV &amp; MCP</div>
+            <h3>Global Gov Tender &amp; Procurement Radar MCP</h3>
+            <p>Monitor live global public procurement tenders and supply contracts from UK Find a Tender (OCDS) and World Bank Notices with clean structured exports.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://apify.com/devpulse_labs/global-tender-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+        <article class="affiliate-card">
+          <div>
+            <div class="affiliate-meta">Zero-Upload Web Suite · インボイス / §19 UStG · 100% Free · Browser-Only</div>
+            <h3>JP &amp; DE Freelance Tax &amp; Invoice Tools</h3>
+            <p>Zero-upload Japanese Qualified Invoice (Tekikaku) and German Kleinunternehmer / VAT invoice compliance calculators for EU and Japan operators.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://allengoldon.github.io/jp-de-freelance-tools/" target="_blank" rel="sponsored noopener noreferrer">Open Tool →</a>
+        </article>
+      </div>
+      <div class="disclosure-note">Ecosystem Note: Featured offline invoice auditors, n8n/Make automation packs, Apify MCP data radars, and freelance tax suites below are first-party DevPulse Labs / Havsoul products and sister tools. All calculations in MarginLedger Tools run 100% locally in your browser.</div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>MarginLedger Tools</strong> — ブラウザ内メモリ完結・サーバー送信ゼロ • 正式なHSコードと通関税率は通関業者にご確認ください。</div>
+      <div>
+        <a href="../../../about/">計算ロジック</a> ·
+        <a href="../../../privacy/">プライバシー</a> ·
+        <a href="../../../contact/">関連ツール・開示</a>
+      </div>
+    </div>
+  </footer>
+  <script>window.TOOL_LOCALE = "jp";</script>
+  <script src="../../../assets/landed-cost-core.js" defer></script>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>
