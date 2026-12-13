@@ -1,0 +1,20 @@
+# MarginLedger Tools
+
+> Cross-Border E-Commerce Landed Cost, VAT/Tariff & Marketplace Margin Calculators (100% Client-Side Execution: Your supplier quotes, HS duty rates, FBA fees, and SKU pricing spreadsheets stay strictly in browser memory and are never transmitted to any server.)
+
+## Localized Entry Points (100% Client-Side, connect-src 'none')
+- [English Suite](https://allengoldon.github.io/marginledger-tools/): Cross-border landed cost, import VAT/duty, dimensional weight, FBA/Shopify net margin & break-even ROAS.
+- [Japanese Suite](https://allengoldon.github.io/marginledger-tools/jp/): Japan import consumption tax (10%), CIF customs valuation & Amazon FBA margin calculators.
+- [German Suite](https://allengoldon.github.io/marginledger-tools/de/): Germany 19% EUSt, IOSS EUR 150 threshold, dimensional weight & marketplace ROAS calculators.
+- [Spanish Suite](https://allengoldon.github.io/marginledger-tools/es/): Spain 21% IVA importacion, CIF customs duty & FBA/Shopify margin calculators.
+
+## Core Calculators
+- [Cross-Border Landed Cost, Import Duty & VAT/GST Calculator](https://allengoldon.github.io/marginledger-tools/tools/landed-cost-vat-duty/): Calculate true unit landed cost across US (FOB/Section 321), Germany (19% MwSt/IOSS), Spain (21% IVA), UK (20% VAT), and Japan (10% JCT) with FX spread savings.
+- [Volumetric / Dimensional Weight, CBM & Carton Packaging Optimizer](https://allengoldon.github.io/marginledger-tools/tools/dimensional-weight-calculator/): Calculate DHL/FedEx/UPS/Amazon FBA dimensional weight (cm/5000, in/139), CBM container capacity, and freight savings from trimming 1 cm off carton dimensions.
+- [Amazon FBA, Shopify & Etsy Net Margin, VAT-Inclusive & Break-Even ROAS Calculator](https://allengoldon.github.io/marginledger-tools/tools/marketplace-margin-roas/): Calculate true net profit, ROI on landed cost, break-even ROAS, max allowable CPA, and exact target retail price with automatic VAT extraction for EU/JP/UK/US sellers.
+- [Multi-Currency Cross-Border SKU Margin Matrix & RFC-4180 CSV Exporter](https://allengoldon.github.io/marginledger-tools/tools/multi-currency-sku-matrix/): Compare landed cost, net margin %, break-even ROAS, and FX spread savings across US, EU (DE/ES), UK, and Japan SKUs in one batch table with instant Excel CSV export.
+
+## Companion DevPulse Labs Tools
+- [DevPulse Tools Portal](https://allengoldon.github.io/devpulse-tools/): Full hub of 24 MCPs, 18 Apify Actors, 13 Gumroad kits & 16 free web suites.
+- [Local CSV & Invoice Instant Auditor Pro ($29/$79)](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro): Offline CSV & payout reconciliation auditor.
+- [OpsGuard Automation Pack ($29/$49/$79)](https://havsoul.gumroad.com/l/opsguard-automation-pack): Production n8n & Make.com operational guardrail blueprints.

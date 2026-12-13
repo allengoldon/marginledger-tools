@@ -101,6 +101,7 @@ class TestCrossBorderLandedCostSuite(unittest.TestCase):
             "404.html",
             "sitemap.xml",
             "robots.txt",
+            "llms.txt",
             "_headers",
             "manifest.webmanifest",
             "build-manifest.json",

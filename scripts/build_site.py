@@ -491,8 +491,43 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     )
     write_text(
         dist / "robots.txt",
-        f"User-agent: *\nAllow: /\nSitemap: {base_url}/sitemap.xml\n",
+        f"# {site['brand']} — AI Search & Crawler Policy\n"
+        f"# LLMs index: {base_url}/llms.txt\n\n"
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: ChatGPT-User\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: Claude-Web\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        f"Sitemap: {base_url}/sitemap.xml\n",
     )
+    llms_lines = [
+        f"# {site['brand']}",
+        "",
+        f"> {site['tagline']} ({site['privacy_pledge']})",
+        "",
+        "## Localized Entry Points (100% Client-Side, connect-src 'none')",
+        f"- [English Suite]({base_url}/): Cross-border landed cost, import VAT/duty, dimensional weight, FBA/Shopify net margin & break-even ROAS.",
+        f"- [Japanese Suite]({base_url}/jp/): Japan import consumption tax (10%), CIF customs valuation & Amazon FBA margin calculators.",
+        f"- [German Suite]({base_url}/de/): Germany 19% EUSt, IOSS EUR 150 threshold, dimensional weight & marketplace ROAS calculators.",
+        f"- [Spanish Suite]({base_url}/es/): Spain 21% IVA importacion, CIF customs duty & FBA/Shopify margin calculators.",
+        "",
+        "## Core Calculators",
+    ]
+    for suite in suites:
+        loc_en = suite["i18n"]["en"]
+        llms_lines.append(f"- [{loc_en['title']}]({base_url}/tools/{suite['slug']}/): {loc_en['meta_description']}")
+    llms_lines.extend([
+        "",
+        "## Companion DevPulse Labs Tools",
+        "- [DevPulse Tools Portal](https://allengoldon.github.io/devpulse-tools/): Full hub of 24 MCPs, 18 Apify Actors, 13 Gumroad kits & 16 free web suites.",
+        "- [Local CSV & Invoice Instant Auditor Pro ($29/$79)](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro): Offline CSV & payout reconciliation auditor.",
+        "- [OpsGuard Automation Pack ($29/$49/$79)](https://havsoul.gumroad.com/l/opsguard-automation-pack): Production n8n & Make.com operational guardrail blueprints.",
+    ])
+    write_text(dist / "llms.txt", "\n".join(llms_lines) + "\n")
     write_text(
         dist / "_headers",
         """/*

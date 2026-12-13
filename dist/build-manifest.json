@@ -1,6 +1,6 @@
 {
   "brand": "MarginLedger Tools",
-  "generated_at": "2026-12-07T12:39:48.422498+00:00",
+  "generated_at": "2026-12-13T03:56:43.435617+00:00",
   "page_count": 24,
   "sitemap_url_count": 23,
   "languages": [
@@ -40,10 +40,11 @@
     "jp/tools/landed-cost-vat-duty/index.html": "3b89b5a520ba5a7a95dd665c8090e88fd52cc1bc3a7cdd5c782ed20315f7d96a",
     "jp/tools/marketplace-margin-roas/index.html": "9015ae1fc3e8f20209e49a3e24fe3494e957156ed8e1624765b0061e5a18b61e",
     "jp/tools/multi-currency-sku-matrix/index.html": "bce82a66f1117945852cf9175203a9c3964be44ca523a4355fec09fcfee2d9a1",
+    "llms.txt": "dcebfd49dae35cbccb116dd9d3c9eae802c493bdf2b6e1fc8125d38ec053d4b8",
     "manifest.webmanifest": "07c30b6196e3139502d0ec8a5329483df45d61acbef54dcc077ba88eb30867cc",
     "privacy/index.html": "a9efe4aa15f2eef8381d715c4062c4153a394138c2938ed261368573f38d8481",
-    "robots.txt": "80bb232d814cfae756d3f28f85b7345db212b2c116deb4baf3172b6302eafac6",
-    "sitemap.xml": "f0d258b5c36f4aa19dee6f49123355eed7a2880124da69c1bf16dfaa7c375942",
+    "robots.txt": "fe326f2d4064ee906d3b81637c3db8142eca238bc13fb8fd382938b7436694e7",
+    "sitemap.xml": "ffae9ec4a27b877ccf651d6951ae20a905a16f23d6adc46f10e222838467951b",
     "tools/dimensional-weight-calculator/index.html": "8d977d23d3950bc7d87d1fb9a87942f7dbbf39d5b4d22c3bb8aa64a2de264463",
     "tools/landed-cost-vat-duty/index.html": "1a90652abb8f096c08c4ed9b9bf82242b26c48e3ba1bbe928625e8911875a5cd",
     "tools/marketplace-margin-roas/index.html": "650bd3189bf771f39c24a4199ba4a4dcf0554915ad2222ec5a44009ba5d2da34",
