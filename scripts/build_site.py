@@ -255,6 +255,17 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     </div>
 {render_ad_slot(site, f"home-mid-{lang_code}")}
 {render_affiliates_section(affiliates=affiliates, disclosure=site['affiliate_disclosure'], heading=lang['partners_heading'])}
+    <section class="dp-wl-banner" aria-label="White-Label Deliverable Preview and Upgrade">
+      <span class="dp-wl-kicker">Offline Invoice &amp; Compliance Companions</span>
+      <h2 class="dp-wl-title">Audit Cross-Border Invoices Offline (Chrome Extension &amp; EU/JP E-Invoice Kit)</h2>
+      <p class="dp-wl-desc">Detect duplicate payout rows and invoice anomalies locally in Chrome, or preview a real white-label EU XRechnung &amp; Japan Qualified Invoice batch compliance audit ledger.</p>
+      <div class="dp-wl-actions">
+        <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/eu-xrechnung-jp-einvoice-audit.html" target="_blank" rel="sponsored noopener noreferrer">Preview Live E-Invoice Audit Ledger</a>
+        <a class="dp-wl-btn" href="https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff" target="_blank" rel="sponsored noopener noreferrer">Free Chrome CSV &amp; Invoice Auditor</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/eu-xrechnung-japan-einvoice-compliance-pack" target="_blank" rel="sponsored noopener noreferrer">EU/JP E-Invoice Kit ($39 / $79)</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+      </div>
+    </section>
   </main>"""
 
         home_ld = [
@@ -337,6 +348,17 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
       </div>
     </section>
 {render_affiliates_section(affiliates=affiliates, disclosure=site['affiliate_disclosure'], heading=lang['partners_heading'], suite_id=suite['id'])}
+    <section class="dp-wl-banner" aria-label="White-Label Deliverable Preview and Upgrade">
+      <span class="dp-wl-kicker">Offline Invoice &amp; Compliance Companions</span>
+      <h2 class="dp-wl-title">Audit Cross-Border Invoices Offline (Chrome Extension &amp; EU/JP E-Invoice Kit)</h2>
+      <p class="dp-wl-desc">Detect duplicate payout rows and invoice anomalies locally in Chrome, or preview a real white-label EU XRechnung &amp; Japan Qualified Invoice batch compliance audit ledger.</p>
+      <div class="dp-wl-actions">
+        <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/eu-xrechnung-jp-einvoice-audit.html" target="_blank" rel="sponsored noopener noreferrer">Preview Live E-Invoice Audit Ledger</a>
+        <a class="dp-wl-btn" href="https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff" target="_blank" rel="sponsored noopener noreferrer">Free Chrome CSV &amp; Invoice Auditor</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/eu-xrechnung-japan-einvoice-compliance-pack" target="_blank" rel="sponsored noopener noreferrer">EU/JP E-Invoice Kit ($39 / $79)</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+      </div>
+    </section>
   </main>"""
 
             tool_ld = [
@@ -433,6 +455,17 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     <article class="panel">
 {p_html}
     </article>
+    <section class="dp-wl-banner" aria-label="White-Label Deliverable Preview and Upgrade">
+      <span class="dp-wl-kicker">Offline Invoice &amp; Compliance Companions</span>
+      <h2 class="dp-wl-title">Audit Cross-Border Invoices Offline (Chrome Extension &amp; EU/JP E-Invoice Kit)</h2>
+      <p class="dp-wl-desc">Detect duplicate payout rows and invoice anomalies locally in Chrome, or preview a real white-label EU XRechnung &amp; Japan Qualified Invoice batch compliance audit ledger.</p>
+      <div class="dp-wl-actions">
+        <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/eu-xrechnung-jp-einvoice-audit.html" target="_blank" rel="sponsored noopener noreferrer">Preview Live E-Invoice Audit Ledger</a>
+        <a class="dp-wl-btn" href="https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff" target="_blank" rel="sponsored noopener noreferrer">Free Chrome CSV &amp; Invoice Auditor</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/eu-xrechnung-japan-einvoice-compliance-pack" target="_blank" rel="sponsored noopener noreferrer">EU/JP E-Invoice Kit ($39 / $79)</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+      </div>
+    </section>
   </main>"""
         page_html = render_shell(
             site=site,
@@ -461,6 +494,17 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
       <p>The page you requested does not exist. Return to the main calculator hub using the button below.</p>
       <a class="btn btn-primary" href="./">Return to Calculators</a>
     </article>
+    <section class="dp-wl-banner" aria-label="White-Label Deliverable Preview and Upgrade">
+      <span class="dp-wl-kicker">Offline Invoice &amp; Compliance Companions</span>
+      <h2 class="dp-wl-title">Audit Cross-Border Invoices Offline (Chrome Extension &amp; EU/JP E-Invoice Kit)</h2>
+      <p class="dp-wl-desc">Detect duplicate payout rows and invoice anomalies locally in Chrome, or preview a real white-label EU XRechnung &amp; Japan Qualified Invoice batch compliance audit ledger.</p>
+      <div class="dp-wl-actions">
+        <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/eu-xrechnung-jp-einvoice-audit.html" target="_blank" rel="sponsored noopener noreferrer">Preview Live E-Invoice Audit Ledger</a>
+        <a class="dp-wl-btn" href="https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff" target="_blank" rel="sponsored noopener noreferrer">Free Chrome CSV &amp; Invoice Auditor</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/eu-xrechnung-japan-einvoice-compliance-pack" target="_blank" rel="sponsored noopener noreferrer">EU/JP E-Invoice Kit ($39 / $79)</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+      </div>
+    </section>
   </main>"""
     not_found_html = render_shell(
         site=site,
